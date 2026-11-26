@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Royal Jaipur Family Getaway | Nov 30 – Dec 3, 2026</title>
+  <title>Royal Jaipur Family Getaway | Mahim, Nilanjana & Adi</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,17 +17,16 @@
             serif: ['Playfair Display', 'serif'],
           },
           colors: {
-            royal: {
-              terracotta: '#D94670',      /* Pink City Terracotta Rose */
-              terracottaDark: '#AD2A51',  /* Deep Bougainvillea Magenta */
-              terracottaLight: '#FCE7EF', /* Soft Blush Pink */
-              marigold: '#F59E0B',        /* Royal Marigold Gold */
-              marigoldLight: '#FEF3C7',   /* Warm Saffron Cream */
-              peacock: '#881337',         /* Rich Jaipur Rose-Plum */
-              peacockDark: '#5B0B24',     /* Deep Crimson-Rose Header/Card Base */
-              peacockLight: '#FFE4EC',    /* Delicate Petal Tint */
-              sandstone: '#FFF7F9',       /* Warm Pink-Sandstone Canvas */
-              sandstoneDark: '#F7E6EC',
+            pinkcity: {
+              rose: '#D84A6F',          /* Hawa Mahal Sandstone Rose */
+              magenta: '#B83256',       /* Bougainvillea Magenta */
+              deepRose: '#6B142E',      /* Deep Royal Crimson-Rose */
+              blush: '#FDF2F5',         /* Soft Blush Canvas */
+              blushCard: '#FCE7ED',     /* Delicate Petal Tint */
+              marigold: '#F59E0B',      /* Royal Marigold Gold */
+              marigoldLight: '#FEF3C7', /* Saffron Cream */
+              peacock: '#0F5C6E',       /* Deep Peacock Teal */
+              peacockLight: '#E0F2F5',  /* Soft Peacock Tint */
             }
           }
         }
@@ -42,26 +41,26 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
-    .royal-hero-bg {
-      background-color: #701332;
+    .pinkcity-hero-bg {
+      background-color: #6B142E;
       background-image:
         radial-gradient(rgba(245, 158, 11, 0.22) 1.5px, transparent 1.5px),
-        radial-gradient(rgba(244, 114, 182, 0.24) 1.5px, #701332 1.5px);
+        radial-gradient(rgba(244, 114, 182, 0.24) 1.5px, #6B142E 1.5px);
       background-size: 32px 32px;
       background-position: 0 0, 16px 16px;
     }
     .nav-pill.active {
-      background-color: #D94670;
+      background-color: #D84A6F;
       color: #ffffff;
-      box-shadow: 0 4px 12px rgba(217, 70, 112, 0.35);
+      box-shadow: 0 4px 12px rgba(216, 74, 111, 0.35);
     }
-    /* Custom cross-browser range slider styling for smooth desktop & mobile touch dragging */
+    /* Custom cross-browser range slider styling */
     input[type="range"]#shopping-slider {
       -webkit-appearance: none;
       appearance: none;
       width: 100%;
-      height: 8px;
-      background: rgba(255, 255, 255, 0.25);
+      height: 10px;
+      background: rgba(255, 255, 255, 0.28);
       border-radius: 9999px;
       outline: none;
       cursor: pointer;
@@ -69,14 +68,14 @@
     input[type="range"]#shopping-slider::-webkit-slider-thumb {
       -webkit-appearance: none;
       appearance: none;
-      width: 22px;
-      height: 22px;
+      width: 24px;
+      height: 24px;
       border-radius: 50%;
       background: #F59E0B;
       border: 3px solid #ffffff;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
       cursor: pointer;
-      transition: transform 0.15s ease;
+      transition: transform 0.15s ease, background-color 0.15s ease;
     }
     input[type="range"]#shopping-slider::-webkit-slider-thumb:hover,
     input[type="range"]#shopping-slider::-webkit-slider-thumb:active {
@@ -84,36 +83,36 @@
       background: #FBBF24;
     }
     input[type="range"]#shopping-slider::-moz-range-thumb {
-      width: 22px;
-      height: 22px;
+      width: 24px;
+      height: 24px;
       border-radius: 50%;
       background: #F59E0B;
       border: 3px solid #ffffff;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
       cursor: pointer;
-      transition: transform 0.15s ease;
+      transition: transform 0.15s ease, background-color 0.15s ease;
     }
   </style>
 </head>
-<body class="bg-royal-sandstone text-slate-800 antialiased selection:bg-royal-terracotta selection:text-white">
+<body class="bg-pinkcity-blush text-slate-800 antialiased selection:bg-pinkcity-rose selection:text-white">
 
   <!-- HERO HEADER -->
-  <header class="royal-hero-bg text-white relative overflow-hidden border-b-4 border-royal-marigold">
+  <header class="pinkcity-hero-bg text-white relative overflow-hidden border-b-4 border-pinkcity-marigold">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 relative z-10">
       <div class="flex flex-wrap items-center gap-2 mb-3">
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-royal-terracotta text-white shadow-sm">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-pinkcity-rose text-white shadow-sm">
           <span>🏰</span> Padharo Mhare Des • The Pink City
         </span>
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-600/90 text-white shadow-sm">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-600/95 text-white shadow-sm">
           <span>✓</span> 92,000 Bonvoy Points • Room & GST 100% Covered
         </span>
       </div>
 
       <h1 class="font-serif text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-white">
-        Jaipur Royal Family Itinerary: Mahim, Nilanjana & Adi
+        Royal Jaipur Family Getaway: Mahim, Nilanjana & Adi
       </h1>
       <p class="mt-2 text-lg sm:text-xl font-medium text-pink-200">
-        Mon, Nov 30 – Thu, Dec 3, 2026 (3 Nights / 4 Days)
+        Mon, Nov 30 – Thu, Dec 3, 2026 (3 Nights / 4 Days) • Winter Sun & Heritage Edition
       </p>
 
       <!-- Key Trip Metadata Cards -->
@@ -121,18 +120,18 @@
         <div class="bg-white/10 backdrop-blur-md border border-pink-200/25 rounded-2xl p-3.5 flex items-start gap-3">
           <span class="text-2xl">🏨</span>
           <div>
-            <p class="text-xs uppercase tracking-wider text-amber-300 font-semibold">Royal Stay</p>
+            <p class="text-xs uppercase tracking-wider text-amber-300 font-semibold">Royal Stay (₹0 Cash)</p>
             <p class="font-bold text-white">ITC Rajputana, Jaipur</p>
-            <p class="text-xs text-pink-100 mt-0.5">Executive Club • Conf #74029921</p>
+            <p class="text-xs text-pink-100 mt-0.5">Executive Club • Conf #74029921 • Check-in 3 PM / Out 12 PM</p>
           </div>
         </div>
 
         <div class="bg-white/10 backdrop-blur-md border border-pink-200/25 rounded-2xl p-3.5 flex items-start gap-3">
           <span class="text-2xl">👨‍👩‍👦</span>
           <div>
-            <p class="text-xs uppercase tracking-wider text-amber-300 font-semibold">Travelers</p>
-            <p class="font-bold text-white">Mahim, Nilanjana & Adi</p>
-            <p class="text-xs text-pink-100 mt-0.5">Toddler-paced • Stroller & AC cab friendly</p>
+            <p class="text-xs uppercase tracking-wider text-amber-300 font-semibold">Family Pacing</p>
+            <p class="font-bold text-white">Mahim, Nilanjana & Adi (2 yrs)</p>
+            <p class="text-xs text-pink-100 mt-0.5">9:30 AM winter starts • Stroller & AC cab paced</p>
           </div>
         </div>
 
@@ -148,62 +147,61 @@
     </div>
   </header>
 
-  <!-- STICKY DAY-WISE & CATEGORY NAVIGATION MENU -->
-  <nav id="sticky-nav" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-pink-200/80 shadow-sm">
+  <!-- STICKY HORIZONTAL NAVIGATION MENU -->
+  <nav id="sticky-nav" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-pink-200 shadow-sm">
     <div class="max-w-6xl mx-auto px-3 sm:px-6">
       <div class="flex items-center gap-2 py-2.5 overflow-x-auto no-scrollbar" role="tablist">
-        <a href="#overview" data-target="overview" class="nav-pill active shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-royal-terracottaLight transition">
-          🌤️ Overview & Weather
+        <a href="#overview" data-target="overview" class="nav-pill active shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-pinkcity-blushCard transition">
+          🌤️ Overview & Winter Timing
         </a>
-        <a href="#day1" data-target="day1" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-royal-terracottaLight transition">
+        <a href="#day1" data-target="day1" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-pinkcity-blushCard transition">
           Day 1: Nov 30
         </a>
-        <a href="#day2" data-target="day2" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-royal-terracottaLight transition">
+        <a href="#day2" data-target="day2" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-pinkcity-blushCard transition">
           Day 2: Dec 1
         </a>
-        <a href="#day3" data-target="day3" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-royal-terracottaLight transition">
+        <a href="#day3" data-target="day3" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-pinkcity-blushCard transition">
           Day 3: Dec 2
         </a>
-        <a href="#day4" data-target="day4" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-royal-terracottaLight transition">
+        <a href="#day4" data-target="day4" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-pinkcity-blushCard transition">
           Day 4: Dec 3
         </a>
-        <a href="#travel-shop" data-target="travel-shop" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-royal-terracottaLight transition">
-          🚕 Travel & Shopping
+        <a href="#travel-souvenirs" data-target="travel-souvenirs" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-pinkcity-blushCard transition">
+          🛍️ Travel & Souvenirs
         </a>
-        <a href="#packing" data-target="packing" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-royal-terracottaLight transition">
-          🎒 Packing & Budget
+        <a href="#packing-budget" data-target="packing-budget" class="nav-pill shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:bg-pinkcity-blushCard transition">
+          💊 Packing & Budget
         </a>
       </div>
     </div>
   </nav>
 
   <!-- MAIN CONTENT CONTAINER -->
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-12">
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-14">
 
-    <!-- SECTION 1: OVERVIEW & WEATHER FORECAST FOR ITC RAJPUTANA -->
+    <!-- SECTION 1: OVERVIEW, WEATHER & WINTER TIMING STRATEGY -->
     <section id="overview" class="scroll-mt-20 space-y-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-royal-terracotta">ITC Rajputana • Gopalbari, Jaipur</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-royal-peacockDark">Weather Forecast (Nov 30 – Dec 3, 2026)</h2>
+          <span class="text-xs font-bold uppercase tracking-widest text-pinkcity-rose">ITC Rajputana • Gopalbari, Jaipur</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-pinkcity-deepRose">Weather & Winter Pacing Strategy</h2>
         </div>
-        <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-pink-100 text-pink-950 px-3 py-1.5 rounded-xl border border-pink-300">
-          🧥 Crisp 11°C–12°C Nights • Pack Warm Layers for Adi
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-pink-100 text-pinkcity-deepRose px-3 py-1.5 rounded-xl border border-pink-300">
+          🧥 Crisp 11°C–12°C Nights • Sunny 23°C–24°C Afternoons
         </span>
       </div>
 
-      <!-- 4-Day Weather Cards -->
+      <!-- 4-Day Weather Forecast Grid -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <!-- Nov 30 -->
         <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm hover:shadow-md transition">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase text-royal-terracotta">Mon • Nov 30</span>
+            <span class="text-xs font-bold uppercase text-pinkcity-rose">Mon • Nov 30</span>
             <span class="text-2xl">☀️</span>
           </div>
           <p class="mt-2 font-bold text-slate-900 text-base">Sunny</p>
           <div class="mt-1.5 flex items-baseline gap-2">
-            <span class="text-2xl font-extrabold text-royal-peacockDark">High 24°C</span>
-            <span class="text-sm font-semibold text-rose-600">/ Low 12°C</span>
+            <span class="text-2xl font-extrabold text-pinkcity-deepRose">High 24°C</span>
+            <span class="text-sm font-semibold text-pinkcity-peacock">/ Low 12°C</span>
           </div>
           <div class="mt-3 pt-2.5 border-t border-pink-100 text-xs text-slate-600 flex items-center justify-between">
             <span>💧 Rain: <strong>0%</strong></span>
@@ -211,16 +209,15 @@
           </div>
         </div>
 
-        <!-- Dec 1 -->
         <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm hover:shadow-md transition">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase text-royal-terracotta">Tue • Dec 1</span>
+            <span class="text-xs font-bold uppercase text-pinkcity-rose">Tue • Dec 1</span>
             <span class="text-2xl">🌤️</span>
           </div>
           <p class="mt-2 font-bold text-slate-900 text-base">Mostly Sunny</p>
           <div class="mt-1.5 flex items-baseline gap-2">
-            <span class="text-2xl font-extrabold text-royal-peacockDark">High 23°C</span>
-            <span class="text-sm font-semibold text-rose-600">/ Low 12°C</span>
+            <span class="text-2xl font-extrabold text-pinkcity-deepRose">High 23°C</span>
+            <span class="text-sm font-semibold text-pinkcity-peacock">/ Low 12°C</span>
           </div>
           <div class="mt-3 pt-2.5 border-t border-pink-100 text-xs text-slate-600 flex items-center justify-between">
             <span>💧 Rain: <strong>0%</strong></span>
@@ -228,16 +225,15 @@
           </div>
         </div>
 
-        <!-- Dec 2 -->
         <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm hover:shadow-md transition">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase text-royal-terracotta">Wed • Dec 2</span>
+            <span class="text-xs font-bold uppercase text-pinkcity-rose">Wed • Dec 2</span>
             <span class="text-2xl">☀️</span>
           </div>
           <p class="mt-2 font-bold text-slate-900 text-base">Sunny</p>
           <div class="mt-1.5 flex items-baseline gap-2">
-            <span class="text-2xl font-extrabold text-royal-peacockDark">High 24°C</span>
-            <span class="text-sm font-semibold text-rose-600">/ Low 11°C</span>
+            <span class="text-2xl font-extrabold text-pinkcity-deepRose">High 24°C</span>
+            <span class="text-sm font-semibold text-pinkcity-peacock">/ Low 11°C</span>
           </div>
           <div class="mt-3 pt-2.5 border-t border-pink-100 text-xs text-slate-600 flex items-center justify-between">
             <span>💧 Rain: <strong>10%</strong></span>
@@ -245,16 +241,15 @@
           </div>
         </div>
 
-        <!-- Dec 3 -->
         <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm hover:shadow-md transition">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase text-royal-terracotta">Thu • Dec 3</span>
+            <span class="text-xs font-bold uppercase text-pinkcity-rose">Thu • Dec 3</span>
             <span class="text-2xl">⛅</span>
           </div>
           <p class="mt-2 font-bold text-slate-900 text-base">Partly Sunny</p>
           <div class="mt-1.5 flex items-baseline gap-2">
-            <span class="text-2xl font-extrabold text-royal-peacockDark">High 24°C</span>
-            <span class="text-sm font-semibold text-rose-600">/ Low 11°C</span>
+            <span class="text-2xl font-extrabold text-pinkcity-deepRose">High 24°C</span>
+            <span class="text-sm font-semibold text-pinkcity-peacock">/ Low 11°C</span>
           </div>
           <div class="mt-3 pt-2.5 border-t border-pink-100 text-xs text-slate-600 flex items-center justify-between">
             <span>💧 Rain: <strong>5%</strong></span>
@@ -263,649 +258,1106 @@
         </div>
       </div>
 
-      <!-- Parenting Weather & Reservation Quick Tip -->
-      <div class="bg-gradient-to-r from-pink-50 to-amber-50 border border-pink-200 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <div class="w-12 h-12 rounded-2xl bg-royal-terracotta/15 text-royal-terracottaDark flex items-center justify-center text-2xl shrink-0">
-          👶
+      <!-- Winter Cold Weather & Family Pacing Playbook -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border-2 border-pink-200 shadow-sm space-y-4">
+        <div class="flex items-center gap-2.5 border-b border-pink-100 pb-3">
+          <span class="text-2xl">❄️</span>
+          <div>
+            <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose">Winter Cold-Weather Rhythm & Adi's Daily Pacing</h3>
+            <p class="text-xs text-slate-500">How we timed every start, warm sun window, hotel nap break & evening layer-up</p>
+          </div>
         </div>
-        <div class="text-sm text-slate-700 leading-relaxed">
-          <strong class="text-royal-peacockDark">Dressing 2-Year-Old Adi:</strong> Sunny afternoons (11 AM – 4 PM) are comfortable at 23°C–24°C with gentle 4–5 mph easterly breezes—ideal for breathable full-sleeve cottons. Once the sun sets (~5:30 PM) and during morning breakfasts, temperatures drop to <strong>11°C–12°C</strong>. Keep a zip-up fleece jacket, warm socks, and a light stroller blanket in your day bag.
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+          <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/80">
+            <p class="font-bold text-pinkcity-magenta">🌅 1. Ideal Start: 9:30 AM</p>
+            <p class="text-slate-700 mt-1 leading-relaxed">
+              Early mornings (6–8:30 AM) hover near <strong>11°C–12°C</strong>. Starting breakfast at <strong>9:30 AM</strong> lets the winter sun warm the air to ~18°C+, keeping Adi comfortable and unhurried.
+            </p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-amber-50/80 border border-amber-200/80">
+            <p class="font-bold text-amber-900">☀️ 2. Warm Sun Window (10 AM – 4 PM)</p>
+            <p class="text-slate-700 mt-1 leading-relaxed">
+              All open-air monuments (Amber Fort, Jaigarh, Hawa Mahal, Jantar Mantar) are sequenced during peak <strong>23°C–24°C sunshine</strong>—warm enough for cotton layers without summer exhaustion.
+            </p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-pinkcity-peacockLight/70 border border-teal-200/80">
+            <p class="font-bold text-pinkcity-peacock">🏨 3. Optional Hotel Reset (4:30 – 6:30 PM)</p>
+            <p class="text-slate-700 mt-1 leading-relaxed">
+              Sunset hits early around <strong>5:30 PM</strong>, bringing a sudden chill. Since ITC Rajputana is central (2–4.5 km from dinners), you have an easy window to return for Adi’s nap and swap into heavy woolens.
+            </p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-rose-50/80 border border-rose-200/80">
+            <p class="font-bold text-pinkcity-deepRose">💊 4. Thyroid & Migraine Timing</p>
+            <p class="text-slate-700 mt-1 leading-relaxed">
+              Take <strong>Thyronorm</strong> at ~8:15 AM upon waking (30–45 mins before 9:30 AM idli/poha). Wear polarized sunglasses between 11 AM–3 PM to prevent sandstone glare migraines.
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- DAY 1: NOV 30 -->
-    <section id="day1" class="scroll-mt-20 space-y-5">
-      <div class="bg-gradient-to-r from-rose-500 via-pink-600 to-rose-700 text-white rounded-2xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+    <!-- ========================================================= -->
+    <!-- DAY 1: MONDAY, NOV 30, 2026 -->
+    <!-- ========================================================= -->
+    <section id="day1" class="scroll-mt-20 space-y-6">
+      <div class="bg-gradient-to-r from-pinkcity-rose via-pinkcity-magenta to-pinkcity-deepRose text-white rounded-2xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <span class="text-xs font-bold uppercase tracking-widest bg-white/20 px-2.5 py-1 rounded-lg">Day 1 • Monday, Nov 30, 2026</span>
           <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-2">Royal Check-In & Illuminated Landmarks</h2>
-          <p class="text-pink-100 text-sm mt-1">Unhurried arrival at ITC Rajputana, open garden strolls & classic clay-pot dinner</p>
-        </div>
-        <div class="bg-white/15 backdrop-blur-sm rounded-xl px-4 py-2.5 text-xs sm:text-sm border border-white/20">
-          <p class="font-semibold">🏨 Check-in: 3:00 PM</p>
-          <p class="text-pink-100">Complimentary Valet & On-Site Parking</p>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- Sightseeing Column -->
-        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-4">
-          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
-            <h3 class="font-serif text-xl font-bold text-royal-peacockDark flex items-center gap-2">
-              <span>📍</span> Sightseeing & Toddler Tips
-            </h3>
-            <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Easy Arrival Pace</span>
-          </div>
-
-          <div class="space-y-4">
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-bold text-slate-900">1. Albert Hall Museum & Ram Niwas Garden</h4>
-                <span class="text-xs font-bold bg-pink-100 text-royal-peacockDark px-2 py-0.5 rounded-md shrink-0">₹50 / adult</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-1">⏰ Evening Illumination: 7:00 PM – 10:00 PM (Adi Free)</p>
-              <p class="text-sm text-slate-700 mt-2">Marvel at Jaipur’s oldest Indo-Saracenic museum lit up in vibrant hues, surrounded by wide open lawns.</p>
-              <p class="text-xs text-emerald-700 font-medium mt-1.5">👶 Adi Tip: Smooth flat pathways around the courtyard are 100% stroller-friendly, and toddlers love watching the flocks of pigeons on the front plaza.</p>
-            </div>
-
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-bold text-slate-900">2. Birla Mandir (Laxmi Narayan Temple)</h4>
-                <span class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md shrink-0">Free Entry</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-1">⏰ Evening Hours: 4:30 PM – 8:00 PM</p>
-              <p class="text-sm text-slate-700 mt-2">Luminous white marble temple nestled at the foot of Moti Dungri hill with peaceful, manicured garden terraces.</p>
-              <p class="text-xs text-rose-800 font-medium mt-1.5">🔄 Alt Option: <strong>Patrika Gate (Jawahar Circle)</strong> — colorful hand-painted pink arches & musical fountain show at 7:00 PM (₹10 entry) with wide stroller paths.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Food Column -->
-        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-4">
-          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
-            <h3 class="font-serif text-xl font-bold text-royal-peacockDark flex items-center gap-2">
-              <span>🍽️</span> Outside Meal Plan
-            </h3>
-            <span class="text-xs font-semibold text-royal-terracottaDark bg-royal-terracottaLight px-2.5 py-1 rounded-full">Est. ₹2,100–₹3,200</span>
-          </div>
-
-          <div class="space-y-4">
-            <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/80">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Lunch • Arrival Comfort</span>
-                  <h4 class="font-bold text-slate-900 text-base">Thali House (Sindhi Camp)</h4>
-                </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-amber-300 px-2.5 py-1 rounded-lg shrink-0">₹500 – ₹800</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 ~500m from ITC Rajputana</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Light Dal-Rice combo, soothing Curd Rice for Adi, and a classic Rajasthani Mini Thali right next to your hotel.</p>
-            </div>
-
-            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-200">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-royal-terracottaDark">Dinner • Heritage Clay-Pot</span>
-                  <h4 class="font-bold text-slate-900 text-base">Handi Restaurant (MI Road)</h4>
-                </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-pink-300 px-2.5 py-1 rounded-lg shrink-0">₹1,600 – ₹2,400</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 ~2 km from hotel (7 mins by cab)</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Signature <em>Rajasthani Handi Meat</em> & <em>Laal Maas</em> with Roomali Roti. Order mild non-spicy Butter Chicken & Jeera Rice for Adi.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DAY 2: DEC 1 -->
-    <section id="day2" class="scroll-mt-20 space-y-5">
-      <div class="bg-gradient-to-r from-fuchsia-800 via-rose-800 to-royal-peacockDark text-white rounded-2xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-widest bg-amber-400/25 text-amber-200 px-2.5 py-1 rounded-lg">Day 2 • Tuesday, Dec 1, 2026</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-2">Amber Fort, Stepwells & Garden Dinner</h2>
-          <p class="text-pink-100 text-sm mt-1">Steamed rice breakfast, hilltop royal architecture & serene courtyard dining</p>
-        </div>
-        <div class="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2.5 text-xs sm:text-sm border border-white/15">
-          <p class="font-semibold text-amber-300">🚙 Private Cab Day</p>
-          <p class="text-pink-100">Drive directly to Suraj Pol Gate</p>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- Sightseeing Column -->
-        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-4">
-          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
-            <h3 class="font-serif text-xl font-bold text-royal-peacockDark flex items-center gap-2">
-              <span>🏰</span> Sightseeing & Toddler Tips
-            </h3>
-            <span class="text-xs font-semibold text-amber-800 bg-amber-100 px-2.5 py-1 rounded-full">Depart 9:30 AM</span>
-          </div>
-
-          <div class="space-y-4">
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-bold text-slate-900">1. Amber Fort (Amer Palace)</h4>
-                <span class="text-xs font-bold bg-pink-100 text-royal-peacockDark px-2 py-0.5 rounded-md shrink-0">₹200 / adult</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-1">⏰ 8:00 AM – 5:30 PM (Adi Free)</p>
-              <p class="text-sm text-slate-700 mt-2">Tour the grand Diwan-i-Aam, painted Ganesh Pol, and sparkling Sheesh Mahal (Mirror Palace) overlooking Maota Lake.</p>
-              <p class="text-xs text-emerald-700 font-medium mt-1.5">👶 Adi Tip: Avoid the steep front stairs & elephant queues—instruct your driver to take the back road straight up to <strong>Suraj Pol gate</strong>! Use a baby carrier inside.</p>
-            </div>
-
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-bold text-slate-900">2. Panna Meena ka Kund & Jal Mahal</h4>
-                <span class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md shrink-0">Free Entry</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-1">⏰ 5 mins from Amber Fort • Easy roadside photo stops</p>
-              <p class="text-sm text-slate-700 mt-2">Admire the geometric 16th-century stepwell behind Amber, followed by a flat lakeside stroll at Jal Mahal (Water Palace) on your way back.</p>
-            </div>
-
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
-              <div class="flex justify-between items-start gap-2">
-                <h4 class="font-bold text-slate-900">3. Optional Afternoon: Jaigarh Fort</h4>
-                <span class="text-xs font-bold bg-pink-100 text-royal-peacockDark px-2 py-0.5 rounded-md shrink-0">₹150 / adult</span>
-              </div>
-              <p class="text-sm text-slate-700 mt-1">If Adi wakes up refreshed from an afternoon car nap, visit nearby <strong>Jaigarh Fort</strong>—flat, wide courtyards and home to <em>Jaivana</em>, the world’s largest wheeled cannon.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Food Column -->
-        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-4">
-          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
-            <h3 class="font-serif text-xl font-bold text-royal-peacockDark flex items-center gap-2">
-              <span>🍽️</span> Outside Meal Plan
-            </h3>
-            <span class="text-xs font-semibold text-royal-terracottaDark bg-royal-terracottaLight px-2.5 py-1 rounded-full">Est. ₹6,900–₹10,000</span>
-          </div>
-
-          <div class="space-y-4">
-            <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Breakfast • Non-Oily Rice Pick</span>
-                  <h4 class="font-bold text-slate-900 text-base">Tapri Central (C-Scheme)</h4>
-                </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-emerald-300 px-2.5 py-1 rounded-lg shrink-0">₹600 – ₹900</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 Central Park view (~3 km from hotel)</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> <em>Steamed Poha</em> (light flattened rice with herbs & fresh lemon) + <em>Steamed Idli Sambhar</em> & cutting masala chai.</p>
-            </div>
-
-            <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/80">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Lunch • Inside Amber Fort</span>
-                  <h4 class="font-bold text-slate-900 text-base">1135 AD (Royal Fine Dining)</h4>
-                </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-amber-300 px-2.5 py-1 rounded-lg shrink-0">₹4,500 – ₹6,500</span>
-              </div>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Thaal-e-Jodhpur, Murgh Sula & saffron Kesari Pulao amidst silver-plated decor and live sitar music.</p>
-            </div>
-
-            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-200">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-royal-terracottaDark">Dinner • Garden Courtyard</span>
-                  <h4 class="font-bold text-slate-900 text-base">Spice Court (Civil Lines)</h4>
-                </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-pink-300 px-2.5 py-1 rounded-lg shrink-0">₹1,800 – ₹2,600</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 ~2.5 km from ITC Rajputana</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Heritage <em>Junglee Maas</em>, Keema Baati, mild Paneer Makhani & Steamed Basmati Rice in a peaceful outdoor lawn.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DAY 3: DEC 2 -->
-    <section id="day3" class="scroll-mt-20 space-y-5">
-      <div class="bg-gradient-to-r from-pink-500 via-rose-500 to-amber-500 text-white rounded-2xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-widest bg-black/15 px-2.5 py-1 rounded-lg">Day 3 • Wednesday, Dec 2, 2026</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-2">Pink City Palaces, Bazaars & Blue Lounge</h2>
-          <p class="text-pink-50 text-sm mt-1">100% stroller-friendly royal courtyards, heritage LMB thali & Italian dinner</p>
+          <p class="text-pink-100 text-sm mt-1">Sunny 24°C / Night 12°C • Gentle arrival sequence south-to-north along JLN Marg</p>
         </div>
         <div class="bg-white/15 backdrop-blur-sm rounded-xl px-4 py-2.5 text-xs sm:text-sm border border-white/25">
-          <p class="font-semibold">🛺 Walled City Cluster</p>
-          <p class="text-pink-50">All 3 sights within 500 meters!</p>
+          <p class="font-semibold">🏨 Check-in: 3:00 PM</p>
+          <p class="text-pink-100">Complimentary Valet Parking</p>
         </div>
       </div>
 
+      <!-- DAY 1 SUMMARY TENTATIVE ITINERARY TABLE -->
+      <div class="bg-white rounded-2xl border border-pink-200 shadow-sm overflow-hidden">
+        <div class="bg-pinkcity-blushCard px-4 sm:px-6 py-3 border-b border-pink-200 flex items-center justify-between">
+          <h3 class="font-serif text-lg font-bold text-pinkcity-deepRose">📋 Day 1 Summary Tentative Schedule</h3>
+          <span class="text-xs font-semibold text-pinkcity-magenta">Sequenced South → North → MI Road</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-pink-50/80 text-pinkcity-deepRose border-b border-pink-200">
+                <th class="py-3 px-4 font-bold whitespace-nowrap">Time Slot</th>
+                <th class="py-3 px-4 font-bold">Activity / Sequenced Stop</th>
+                <th class="py-3 px-4 font-bold">Travel Direction & Distance</th>
+                <th class="py-3 px-4 font-bold whitespace-nowrap">Duration</th>
+                <th class="py-3 px-4 font-bold">Meal / Winter Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-pink-100">
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">1:30 PM – 3:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Arrival Lunch & ITC Rajputana Check-In</td>
+                <td class="py-3 px-4 text-slate-600">Gopalbari (500m from Sindhi Camp)</td>
+                <td class="py-3 px-4 whitespace-nowrap">90 mins</td>
+                <td class="py-3 px-4 text-slate-700">Thali House (₹500–₹800) or Jaipur Pavilion; settle into room</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">4:45 PM – 5:30 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 1: Birla Mandir (Laxmi Narayan Temple)</td>
+                <td class="py-3 px-4 text-slate-600">5.0 km South-East via Bhawani Singh Rd (15 min cab)</td>
+                <td class="py-3 px-4 whitespace-nowrap">45 mins</td>
+                <td class="py-3 px-4 text-slate-700">Free entry; golden hour marble glow before 5:30 PM sunset</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">6:00 PM – 7:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 2: Albert Hall Museum & Ram Niwas Garden</td>
+                <td class="py-3 px-4 text-slate-600">2.5 km North on JLN Marg (8 min cab)</td>
+                <td class="py-3 px-4 whitespace-nowrap">60 mins</td>
+                <td class="py-3 px-4 text-slate-700">₹100/adult (Adi free); evening floodlights & stroller lawns</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">7:15 PM – 8:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Optional Stop 3: Patrika Gate Musical Fountain</td>
+                <td class="py-3 px-4 text-slate-600">7.5 km South on JLN Marg (if Adi is energetic)</td>
+                <td class="py-3 px-4 whitespace-nowrap">45 mins</td>
+                <td class="py-3 px-4 text-slate-700">₹10 entry; bundle Adi in fleece jacket (drops to ~15°C)</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">8:15 PM – 9:30 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Dinner on MI Road → Return to Hotel</td>
+                <td class="py-3 px-4 text-slate-600">2.0 km West from Albert Hall → 2 km to hotel</td>
+                <td class="py-3 px-4 whitespace-nowrap">75 mins</td>
+                <td class="py-3 px-4 text-slate-700">Handi Restaurant (₹1,600–₹2,400) or Niro's (₹1,800–₹2,500)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- DAY 1 DETAILED CARDS -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- Sightseeing Column -->
-        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-4">
-          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
-            <h3 class="font-serif text-xl font-bold text-royal-peacockDark flex items-center gap-2">
-              <span>👑</span> Sightseeing & Toddler Tips
-            </h3>
-            <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Ultra Stroller Friendly</span>
-          </div>
+        <!-- Detailed Sightseeing Sequence -->
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/80 shadow-sm space-y-4">
+          <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose border-b border-pink-100 pb-3 flex items-center gap-2">
+            <span>📍</span> Detailed Sightseeing Sequence & Directions
+          </h3>
 
           <div class="space-y-4">
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
+            <div class="p-4 rounded-xl bg-pinkcity-blush border border-pink-200/70">
               <div class="flex justify-between items-start gap-2">
-                <h4 class="font-bold text-slate-900">1. Hawa Mahal (Palace of Winds)</h4>
-                <span class="text-xs font-bold bg-pink-100 text-royal-peacockDark px-2 py-0.5 rounded-md shrink-0">₹100 / adult</span>
+                <h4 class="font-bold text-slate-900">Stop 1: Birla Mandir (4:45 PM • 45 mins)</h4>
+                <span class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-md shrink-0">Free Entry</span>
               </div>
-              <p class="text-xs text-slate-500 mt-1">⏰ Best morning light: 9:30 AM – 10:30 AM</p>
-              <p class="text-sm text-slate-700 mt-2">Photograph the iconic 953-window pink sandstone facade from the front boulevard or opposite rooftop cafes without climbing narrow interior ramps with a toddler.</p>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: Take Uber/Ola 5.0 km South-East via Bhawani Singh Road (~15 mins)</p>
+              <p class="text-sm text-slate-700 mt-2">Start here before dark so you can enjoy the gleaming white marble carvings and lush manicured gardens at the foot of Moti Dungri hill while temperatures are still ~20°C.</p>
+              <p class="text-xs text-pinkcity-peacock font-medium mt-1.5">👶 Adi Tip: Keep the stroller parked near the lower garden terrace; clean marble steps are easy for holding Adi’s hand.</p>
             </div>
 
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
+            <div class="p-4 rounded-xl bg-pinkcity-blush border border-pink-200/70">
               <div class="flex justify-between items-start gap-2">
-                <h4 class="font-bold text-slate-900">2. Jantar Mantar Astronomical Observatory</h4>
-                <span class="text-xs font-bold bg-pink-100 text-royal-peacockDark px-2 py-0.5 rounded-md shrink-0">₹100 / adult</span>
+                <h4 class="font-bold text-slate-900">Stop 2: Albert Hall Museum & Ram Niwas Garden (6:00 PM • 60 mins)</h4>
+                <span class="text-xs font-bold bg-pink-100 text-pinkcity-deepRose px-2.5 py-0.5 rounded-md shrink-0">₹100 / adult</span>
               </div>
-              <p class="text-xs text-slate-500 mt-1">⏰ 9:00 AM – 5:00 PM (Adi Free)</p>
-              <p class="text-sm text-slate-700 mt-2">UNESCO World Heritage site featuring giant stone sundials. Wide, flat paved plazas allow effortless stroller pushing.</p>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: Head 2.5 km straight North up JLN Marg (~8 mins)</p>
+              <p class="text-sm text-slate-700 mt-2">Placed second in sequence specifically so you catch the dramatic evening floodlighting of Jaipur’s oldest Indo-Saracenic museum. Inside, Adi will love the Egyptian mummy gallery and royal armor.</p>
+              <p class="text-xs text-pinkcity-peacock font-medium mt-1.5">👶 Adi Tip: 100% stroller-friendly exterior plazas. Put on Adi’s fleece jacket right at 6:00 PM as dusk sets in.</p>
             </div>
 
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
+            <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200/80">
               <div class="flex justify-between items-start gap-2">
-                <h4 class="font-bold text-slate-900">3. City Palace Museum & Peacock Gate</h4>
-                <span class="text-xs font-bold bg-pink-100 text-royal-peacockDark px-2 py-0.5 rounded-md shrink-0">₹300 / adult</span>
+                <h4 class="font-bold text-slate-900">Optional Stop 3: Patrika Gate at Jawahar Circle (7:15 PM • 45 mins)</h4>
+                <span class="text-xs font-bold bg-amber-100 text-amber-900 px-2.5 py-0.5 rounded-md shrink-0">₹10 / adult</span>
               </div>
-              <p class="text-xs text-slate-500 mt-1">⏰ 9:30 AM – 6:30 PM (Adi Free)</p>
-              <p class="text-sm text-slate-700 mt-2">Spotless royal courtyards, giant silver vessels, and the famous <strong>Peacock Gate (Pritam Niwas Chowk)</strong>—spacious and calm for Adi to walk around safely.</p>
+              <p class="text-xs text-amber-800 font-semibold mt-1">🧭 Direction: 7.5 km South on JLN Marg (or save for Day 4 morning if Adi is sleepy)</p>
+              <p class="text-sm text-slate-700 mt-2">Vibrant hand-painted pink arches celebrating Rajasthan’s heritage, paired with a colorful musical fountain show starting at 7:00 PM.</p>
             </div>
           </div>
         </div>
 
-        <!-- Food Column -->
-        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-4">
-          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
-            <h3 class="font-serif text-xl font-bold text-royal-peacockDark flex items-center gap-2">
-              <span>🍽️</span> Outside Meal Plan
-            </h3>
-            <span class="text-xs font-semibold text-royal-terracottaDark bg-royal-terracottaLight px-2.5 py-1 rounded-full">Est. ₹5,200–₹7,300</span>
-          </div>
+        <!-- Detailed Dining Options -->
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/80 shadow-sm space-y-4">
+          <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose border-b border-pink-100 pb-3 flex items-center gap-2">
+            <span>🍽️</span> Day 1 Lunch & Dinner Options
+          </h3>
 
           <div class="space-y-4">
-            <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Breakfast • Zero-Oil Steamed Rice</span>
-                  <h4 class="font-bold text-slate-900 text-base">Dosaka (C-Scheme)</h4>
+            <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200/80">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Arrival Lunch Options (1:30 PM)</span>
+              <div class="mt-2 space-y-2.5 text-sm">
+                <div class="bg-white p-3 rounded-lg border border-amber-200">
+                  <div class="flex justify-between font-bold text-slate-900">
+                    <span>Option A: Thali House (Sindhi Camp, 500m)</span>
+                    <span class="text-pinkcity-rose">₹500 – ₹800</span>
+                  </div>
+                  <p class="text-slate-600 text-xs mt-1">Quick, comforting Dal-Rice combo, Curd Rice for Adi, and Rajasthani Mini Thali steps from your hotel.</p>
                 </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-emerald-300 px-2.5 py-1 rounded-lg shrink-0">₹400 – ₹700</span>
+                <div class="bg-white p-3 rounded-lg border border-amber-200">
+                  <div class="flex justify-between font-bold text-slate-900">
+                    <span>Option B: Jaipur Pavilion (In-Hotel Light Bite)</span>
+                    <span class="text-pinkcity-rose">₹1,800 – ₹2,500</span>
+                  </div>
+                  <p class="text-slate-600 text-xs mt-1">If checking in hungry at 3:00 PM, order comforting Khichdi or Steamed Rice & Dal right in the courtyard.</p>
+                </div>
               </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 ~3 km from hotel</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Soft <em>Steamed Idli Platter</em> (fermented rice-lentil cakes) with piping hot vegetable Sambar & coconut chutney—gentle on everyone’s stomach.</p>
             </div>
 
-            <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/80">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Lunch • Johari Bazaar Landmark</span>
-                  <h4 class="font-bold text-slate-900 text-base">Laxmi Misthan Bhandar (LMB)</h4>
+            <div class="p-4 rounded-xl bg-pink-50/70 border border-pink-200">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-pinkcity-magenta">Dinner Options (8:15 PM • MI Road, 2 km from Hotel)</span>
+              <div class="mt-2 space-y-2.5 text-sm">
+                <div class="bg-white p-3 rounded-lg border border-pink-200">
+                  <div class="flex justify-between font-bold text-slate-900">
+                    <span>Option A: Handi Restaurant (MI Road)</span>
+                    <span class="text-pinkcity-rose">₹1,600 – ₹2,400</span>
+                  </div>
+                  <p class="text-slate-600 text-xs mt-1"><strong>Best to Have:</strong> Clay-pot <em>Rajasthani Handi Meat</em>, Laal Maas & Roomali Roti; mild non-spicy Butter Chicken & Jeera Rice for Adi.</p>
                 </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-amber-300 px-2.5 py-1 rounded-lg shrink-0">₹1,800 – ₹2,400</span>
-              </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 Steps from Hawa Mahal & City Palace</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Royal Rajasthani Vegetarian Thali (Dal Baati Churma, Gatte, Ker Sangri, Pulao) + famous <em>Paneer Ghewar</em>.</p>
-            </div>
-
-            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-200">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-royal-terracottaDark">Dinner • Cobalt-Blue Lounge</span>
-                  <h4 class="font-bold text-slate-900 text-base">Bar Palladio Jaipur (Kanota Bagh)</h4>
+                <div class="bg-white p-3 rounded-lg border border-pink-200">
+                  <div class="flex justify-between font-bold text-slate-900">
+                    <span>Option B: Niro's Restaurant (MI Road, since 1949)</span>
+                    <span class="text-pinkcity-rose">₹1,800 – ₹2,500</span>
+                  </div>
+                  <p class="text-slate-600 text-xs mt-1"><strong>Best to Have:</strong> Classic Continental baked dishes, mild Chicken Soup, Tandoori platters & Rajasthani curries in a cozy heritage dining room.</p>
                 </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-pink-300 px-2.5 py-1 rounded-lg shrink-0">₹3,000 – ₹4,200</span>
               </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 ~4.5 km from hotel • Book 6:30 PM early slot</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Handmade Gnocchi Sorrentina, Penne all’Arrabbiata & Tiramisu—soft Italian pasta is a guaranteed toddler favorite!</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- DAY 4: DEC 3 -->
-    <section id="day4" class="scroll-mt-20 space-y-5">
-      <div class="bg-gradient-to-r from-rose-700 via-pink-700 to-amber-600 text-white rounded-2xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+    <!-- ========================================================= -->
+    <!-- DAY 2: TUESDAY, DEC 1, 2026 -->
+    <!-- ========================================================= -->
+    <section id="day2" class="scroll-mt-20 space-y-6">
+      <div class="bg-gradient-to-r from-fuchsia-800 via-pinkcity-magenta to-pinkcity-deepRose text-white rounded-2xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest bg-amber-400/25 text-amber-200 px-2.5 py-1 rounded-lg">Day 2 • Tuesday, Dec 1, 2026</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-2">Amer Corridor: Stepwell, Amber Fort, Jaigarh & Jal Mahal</h2>
+          <p class="text-pink-100 text-sm mt-1">Mostly Sunny 23°C / Night 12°C • Sequenced North-to-South along Amer Road with Private AC Cab</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2.5 text-xs sm:text-sm border border-white/20">
+          <p class="font-semibold text-amber-300">🚙 Full-Day AC Cab</p>
+          <p class="text-pink-100">Use rear Suraj Pol road at Amber</p>
+        </div>
+      </div>
+
+      <!-- DAY 2 SUMMARY TENTATIVE ITINERARY TABLE -->
+      <div class="bg-white rounded-2xl border border-pink-200 shadow-sm overflow-hidden">
+        <div class="bg-pinkcity-blushCard px-4 sm:px-6 py-3 border-b border-pink-200 flex items-center justify-between">
+          <h3 class="font-serif text-lg font-bold text-pinkcity-deepRose">📋 Day 2 Summary Tentative Schedule</h3>
+          <span class="text-xs font-semibold text-pinkcity-magenta">Sequenced Amer Loop → Back South</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-pink-50/80 text-pinkcity-deepRose border-b border-pink-200">
+                <th class="py-3 px-4 font-bold whitespace-nowrap">Time Slot</th>
+                <th class="py-3 px-4 font-bold">Activity / Sequenced Stop</th>
+                <th class="py-3 px-4 font-bold">Travel Direction & Distance</th>
+                <th class="py-3 px-4 font-bold whitespace-nowrap">Duration</th>
+                <th class="py-3 px-4 font-bold">Meal / Winter Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-pink-100">
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">9:30 AM – 10:15 AM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Non-Oily Steamed Rice Breakfast</td>
+                <td class="py-3 px-4 text-slate-600">3.0 km South-East to Tapri Central, C-Scheme</td>
+                <td class="py-3 px-4 whitespace-nowrap">45 mins</td>
+                <td class="py-3 px-4 text-slate-700">Steamed Poha & Idli Sambhar (₹600–₹900); air warms to ~19°C</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">10:50 AM – 11:20 AM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 1: Panna Meena ka Kund Stepwell</td>
+                <td class="py-3 px-4 text-slate-600">13.5 km North-East via Amer Rd (35 min cab)</td>
+                <td class="py-3 px-4 whitespace-nowrap">30 mins</td>
+                <td class="py-3 px-4 text-slate-700">Free entry; visit right before Amber Fort while uncrowded</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">11:30 AM – 1:45 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 2: Amber Fort (via Suraj Pol Rear Gate)</td>
+                <td class="py-3 px-4 text-slate-600">1.0 km uphill from Panna Meena (5 min drive)</td>
+                <td class="py-3 px-4 whitespace-nowrap">2 hrs 15m</td>
+                <td class="py-3 px-4 text-slate-700">₹200/adult (Adi free); peak 23°C sun; use baby carrier</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">1:45 PM – 3:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Lunch in Amer (Royal or Rooftop View)</td>
+                <td class="py-3 px-4 text-slate-600">Inside Jaleb Chowk or 600m opposite Fort</td>
+                <td class="py-3 px-4 whitespace-nowrap">75 mins</td>
+                <td class="py-3 px-4 text-slate-700">1135 AD (₹4,500–₹6,500) OR Stag Rooftop (₹1,200–₹1,800)</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">3:15 PM – 4:15 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 3: Jaigarh Fort (World's Largest Cannon)</td>
+                <td class="py-3 px-4 text-slate-600">3.0 km uphill via Aravalli ridge road (10 mins)</td>
+                <td class="py-3 px-4 whitespace-nowrap">60 mins</td>
+                <td class="py-3 px-4 text-slate-700">₹150/adult; flat courtyards (Adi can nap in cab on drive up)</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">4:35 PM – 5:05 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 4: Jal Mahal Sunset Promenade</td>
+                <td class="py-3 px-4 text-slate-600">5.5 km South heading back toward city (15 mins)</td>
+                <td class="py-3 px-4 whitespace-nowrap">30 mins</td>
+                <td class="py-3 px-4 text-slate-700">Free roadside promenade; golden sunset reflection on Man Sagar</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">5:30 PM – 7:30 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Hotel Warm-Up & Rest at ITC Rajputana</td>
+                <td class="py-3 px-4 text-slate-600">8.5 km South-West back to Gopalbari (20 mins)</td>
+                <td class="py-3 px-4 whitespace-nowrap">2 hrs</td>
+                <td class="py-3 px-4 text-slate-700">Escape 5:30 PM sunset chill; change Adi into warm woolens</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">7:45 PM – 9:15 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Dinner: Spice Court OR Peacock Rooftop</td>
+                <td class="py-3 px-4 text-slate-600">2.5 km West (Civil Lines) or 1.2 km (Hathroi)</td>
+                <td class="py-3 px-4 whitespace-nowrap">90 mins</td>
+                <td class="py-3 px-4 text-slate-700">Spice Court (₹1,800–₹2,600) or Peacock Rooftop (₹1,600–₹2,300)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- DAY 2 DETAILED CARDS -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/80 shadow-sm space-y-4">
+          <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose border-b border-pink-100 pb-3 flex items-center gap-2">
+            <span>🏰</span> Amer Loop Sequence & Toddler Navigation
+          </h3>
+
+          <div class="space-y-3.5">
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="font-bold text-slate-900">Stop 1: Panna Meena ka Kund (10:50 AM • 30 mins)</h4>
+                <span class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md shrink-0">Free</span>
+              </div>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: 13.5 km NE via Amer Rd; turn left behind Amber Town</p>
+              <p class="text-sm text-slate-700 mt-1.5">Visiting this symmetrical 16th-century stepwell <em>before</em> Amber Fort means soft morning light and fewer tour buses. Keep a firm grip on Adi’s hand near the open stairs.</p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="font-bold text-slate-900">Stop 2: Amber Fort via Suraj Pol Gate (11:30 AM • 2.25 hrs)</h4>
+                <span class="text-xs font-bold bg-pink-100 text-pinkcity-deepRose px-2 py-0.5 rounded-md shrink-0">₹200 / adult</span>
+              </div>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: 1 km uphill via the rear paved road straight to Suraj Pol</p>
+              <p class="text-sm text-slate-700 mt-1.5">Bypassing the steep front staircase saves 20 minutes of climbing. Explore Diwan-i-Aam, Ganesh Pol, and Sheesh Mahal in warm 23°C midday sun using a baby carrier.</p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="font-bold text-slate-900">Stop 3: Jaigarh Fort (3:15 PM • 60 mins)</h4>
+                <span class="text-xs font-bold bg-pink-100 text-pinkcity-deepRose px-2 py-0.5 rounded-md shrink-0">₹150 / adult</span>
+              </div>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: 3 km scenic uphill drive from Amber Fort</p>
+              <p class="text-sm text-slate-700 mt-1.5">Wide, flat courtyards with sweeping Aravalli hill views and <em>Jaivana</em> (world’s largest cannon on wheels)—easy for toddlers to walk around.</p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="font-bold text-slate-900">Stop 4: Jal Mahal Sunset Stop (4:35 PM • 30 mins)</h4>
+                <span class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md shrink-0">Free</span>
+              </div>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: 5.5 km South on Amer Rd en route back to ITC Rajputana</p>
+              <p class="text-sm text-slate-700 mt-1.5">Flat lakeside walkway for golden-hour family photos before heading back to ITC Rajputana at 5:30 PM to rest and layer up.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 2 Meals -->
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/80 shadow-sm space-y-4">
+          <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose border-b border-pink-100 pb-3 flex items-center gap-2">
+            <span>🍽️</span> Day 2 Breakfast, Lunch & Dinner Options
+          </h3>
+
+          <div class="space-y-3.5 text-sm">
+            <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
+              <div class="flex justify-between font-bold text-slate-900">
+                <span>Breakfast (9:30 AM): Tapri Central (C-Scheme, 3 km)</span>
+                <span class="text-emerald-800">₹600 – ₹900</span>
+              </div>
+              <p class="text-xs text-slate-700 mt-1"><strong>Non-Oily Rice Pick:</strong> <em>Steamed Poha</em> (light flattened rice with herbs & lemon), <em>Steamed Idli Sambhar</em> & cutting masala chai overlooking Central Park.</p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/80 space-y-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Lunch Options Near Amber Fort (1:45 PM)</span>
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option A: 1135 AD (Inside Amber Fort Courtyard)</span>
+                  <span class="text-pinkcity-rose">₹4,500 – ₹6,500</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">Opulent silver-plated royal dining; Thaal-e-Jodhpur, Murgh Sula & saffron Kesari Pulao.</p>
+              </div>
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option B: The Stag Rooftop Cafe (Opposite Amber Fort)</span>
+                  <span class="text-pinkcity-rose">₹1,200 – ₹1,800</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">Casual, breezy terrace directly facing Amber Fort walls; great wood-fired pizzas, pasta & Dal-Chawal.</p>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-200 space-y-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-pinkcity-magenta">Dinner Options After Hotel Warm-Up (7:45 PM)</span>
+              <div class="bg-white p-2.5 rounded-lg border border-pink-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option A: Spice Court (Civil Lines, 2.5 km)</span>
+                  <span class="text-pinkcity-rose">₹1,800 – ₹2,600</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">Heritage <em>Junglee Maas</em>, Keema Baati, mild Paneer Makhani & Steamed Basmati Rice (has outdoor heaters in winter).</p>
+              </div>
+              <div class="bg-white p-2.5 rounded-lg border border-pink-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option B: Peacock Rooftop Restaurant (Hathroi, 1.2 km)</span>
+                  <span class="text-pinkcity-rose">₹1,600 – ₹2,300</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">Right next to ITC Rajputana; multi-cuisine North Indian, Rajasthani & mild pasta dishes in a vibrant covered patio.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- DAY 3: WEDNESDAY, DEC 2, 2026 -->
+    <!-- ========================================================= -->
+    <section id="day3" class="scroll-mt-20 space-y-6">
+      <div class="bg-gradient-to-r from-pinkcity-rose via-rose-500 to-amber-500 text-white rounded-2xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest bg-black/15 px-2.5 py-1 rounded-lg">Day 3 • Wednesday, Dec 2, 2026</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-2">Walled Pink City: Hawa Mahal, Jantar Mantar, City Palace & Bazaars</h2>
+          <p class="text-pink-50 text-sm mt-1">Sunny 24°C / Night 11°C • Tight 500-meter walking/stroller cluster + hotel nap break before dinner</p>
+        </div>
+        <div class="bg-white/15 backdrop-blur-sm rounded-xl px-4 py-2.5 text-xs sm:text-sm border border-white/25">
+          <p class="font-semibold">👶 100% Stroller Friendly</p>
+          <p class="text-pink-50">All sights within 5 mins of each other</p>
+        </div>
+      </div>
+
+      <!-- DAY 3 SUMMARY TENTATIVE ITINERARY TABLE -->
+      <div class="bg-white rounded-2xl border border-pink-200 shadow-sm overflow-hidden">
+        <div class="bg-pinkcity-blushCard px-4 sm:px-6 py-3 border-b border-pink-200 flex items-center justify-between">
+          <h3 class="font-serif text-lg font-bold text-pinkcity-deepRose">📋 Day 3 Summary Tentative Schedule</h3>
+          <span class="text-xs font-semibold text-pinkcity-magenta">Sequenced Badi Chaupar → Sireh Deori → Bazaars</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-pink-50/80 text-pinkcity-deepRose border-b border-pink-200">
+                <th class="py-3 px-4 font-bold whitespace-nowrap">Time Slot</th>
+                <th class="py-3 px-4 font-bold">Activity / Sequenced Stop</th>
+                <th class="py-3 px-4 font-bold">Travel Direction & Distance</th>
+                <th class="py-3 px-4 font-bold whitespace-nowrap">Duration</th>
+                <th class="py-3 px-4 font-bold">Meal / Winter Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-pink-100">
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">9:30 AM – 10:15 AM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Zero-Oil Steamed Idli Breakfast</td>
+                <td class="py-3 px-4 text-slate-600">3.0 km South-East to Dosaka, C-Scheme</td>
+                <td class="py-3 px-4 whitespace-nowrap">45 mins</td>
+                <td class="py-3 px-4 text-slate-700">Steamed Idli Platter & Sambar (₹400–₹700); mild on digestion</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">10:35 AM – 11:20 AM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 1: Hawa Mahal (Morning Sun Facade)</td>
+                <td class="py-3 px-4 text-slate-600">3.8 km North-East via MI Rd to Badi Chaupar</td>
+                <td class="py-3 px-4 whitespace-nowrap">45 mins</td>
+                <td class="py-3 px-4 text-slate-700">₹100/adult; morning sun illuminates the 953 pink windows</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">11:30 AM – 12:30 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 2: Jantar Mantar Observatory</td>
+                <td class="py-3 px-4 text-slate-600">300m West via Sireh Deori Gate (4 min walk)</td>
+                <td class="py-3 px-4 whitespace-nowrap">60 mins</td>
+                <td class="py-3 px-4 text-slate-700">₹100/adult (Adi free); wide stone plazas ideal for stroller</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">12:45 PM – 2:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Walled City Heritage Lunch</td>
+                <td class="py-3 px-4 text-slate-600">400m South into Johari Bazaar (or next to Palace)</td>
+                <td class="py-3 px-4 whitespace-nowrap">75 mins</td>
+                <td class="py-3 px-4 text-slate-700">LMB Thali & Ghewar (₹1,800–₹2,400) OR Govindam Retreat</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">2:15 PM – 4:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 3: City Palace Museum & Peacock Gate</td>
+                <td class="py-3 px-4 text-slate-600">400m North back to Tripolia / Sireh Deori Gate</td>
+                <td class="py-3 px-4 whitespace-nowrap">1 hr 45m</td>
+                <td class="py-3 px-4 text-slate-700">₹300/adult; warm 24°C afternoon; spacious safe courtyards</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">4:00 PM – 5:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Stop 4: Johari & Bapu Bazaar Shopping</td>
+                <td class="py-3 px-4 text-slate-600">Adjacent to Hawa Mahal / Tripolia Bazaar</td>
+                <td class="py-3 px-4 whitespace-nowrap">60 mins</td>
+                <td class="py-3 px-4 text-slate-700">Jaipuri Razai quilts, Mojari juttis & Lac bangles</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">5:15 PM – 7:15 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Return to ITC Rajputana (Rest & Warm Layers)</td>
+                <td class="py-3 px-4 text-slate-600">4.2 km West via MI Rd to Gopalbari (15 min cab)</td>
+                <td class="py-3 px-4 whitespace-nowrap">2 hrs</td>
+                <td class="py-3 px-4 text-slate-700">Coldest night (11°C); dress Adi in thermal + warm fleece</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">7:30 PM – 9:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Dinner: Bar Palladio OR Jai Mahal Palace</td>
+                <td class="py-3 px-4 text-slate-600">4.5 km East (Kanota Bagh) or 2.2 km (Civil Lines)</td>
+                <td class="py-3 px-4 whitespace-nowrap">90 mins</td>
+                <td class="py-3 px-4 text-slate-700">Bar Palladio (₹3,000–₹4,200) or Cinnamon (₹3,500–₹5,000)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- DAY 3 DETAILED CARDS -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/80 shadow-sm space-y-4">
+          <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose border-b border-pink-100 pb-3 flex items-center gap-2">
+            <span>👑</span> Walled City Sequence & Directions
+          </h3>
+
+          <div class="space-y-3.5">
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="font-bold text-slate-900">Stop 1: Hawa Mahal (10:35 AM • 45 mins)</h4>
+                <span class="text-xs font-bold bg-pink-100 text-pinkcity-deepRose px-2 py-0.5 rounded-md shrink-0">₹100 / adult</span>
+              </div>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: 3.8 km NE from Dosaka to Badi Chaupar</p>
+              <p class="text-sm text-slate-700 mt-1.5">East-facing windows glow brightest before 11:30 AM. Capture photos from across the street (Tattoo Cafe / Wind View Cafe) instead of navigating steep interior ramps with Adi.</p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="font-bold text-slate-900">Stop 2: Jantar Mantar (11:30 AM • 60 mins)</h4>
+                <span class="text-xs font-bold bg-pink-100 text-pinkcity-deepRose px-2 py-0.5 rounded-md shrink-0">₹100 / adult</span>
+              </div>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: 300m West via Sireh Deori Gate (4-minute stroller walk)</p>
+              <p class="text-sm text-slate-700 mt-1.5">UNESCO World Heritage astronomical park with giant stone sundials and smooth paved walkways.</p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="font-bold text-slate-900">Stop 3: City Palace & Peacock Gate (2:15 PM • 1 hr 45m)</h4>
+                <span class="text-xs font-bold bg-pink-100 text-pinkcity-deepRose px-2 py-0.5 rounded-md shrink-0">₹300 / adult</span>
+              </div>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: Directly next door to Jantar Mantar</p>
+              <p class="text-sm text-slate-700 mt-1.5">Explore Mubarak Mahal, giant silver urns, and the four seasonal gates (including the famous <strong>Peacock Gate</strong>) in peaceful afternoon sunshine.</p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="font-bold text-slate-900">Stop 4: Johari & Bapu Bazaar (4:00 PM • 60 mins)</h4>
+                <span class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md shrink-0">Market Stroll</span>
+              </div>
+              <p class="text-xs text-pinkcity-magenta font-semibold mt-1">🧭 Direction: 3-minute e-rickshaw south from Tripolia Gate</p>
+              <p class="text-sm text-slate-700 mt-1.5">Pick up vacuum-packed Jaipuri Razai quilts, leather Mojari juttis, and lac bangles before returning to ITC Rajputana at 5:15 PM.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 3 Meals -->
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/80 shadow-sm space-y-4">
+          <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose border-b border-pink-100 pb-3 flex items-center gap-2">
+            <span>🍽️</span> Day 3 Breakfast, Lunch & Dinner Options
+          </h3>
+
+          <div class="space-y-3.5 text-sm">
+            <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
+              <div class="flex justify-between font-bold text-slate-900">
+                <span>Breakfast (9:30 AM): Dosaka (C-Scheme, 3 km)</span>
+                <span class="text-emerald-800">₹400 – ₹700</span>
+              </div>
+              <p class="text-xs text-slate-700 mt-1"><strong>Zero-Oil Rice Pick:</strong> Soft <em>Steamed Idli Platter</em> with piping hot vegetable Sambar & fresh coconut chutney—ideal for all three of you.</p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/80 space-y-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Walled City Lunch Options (12:45 PM)</span>
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option A: Laxmi Misthan Bhandar / LMB (Johari Bazaar)</span>
+                  <span class="text-pinkcity-rose">₹1,800 – ₹2,400</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">AC heritage dining hall; Royal Rajasthani Vegetarian Thali + iconic <em>Paneer Ghewar</em>.</p>
+              </div>
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option B: Govindam Retreat (Near City Palace)</span>
+                  <span class="text-pinkcity-rose">₹1,200 – ₹1,800</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">Rooftop view overlooking Govind Dev Ji temple gardens with mild North Indian & Rajasthani thalis.</p>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-pink-50/70 border border-pink-200 space-y-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-pinkcity-magenta">Dinner Options After Hotel Nap (7:30 PM)</span>
+              <div class="bg-white p-2.5 rounded-lg border border-pink-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option A: Bar Palladio Jaipur (Kanota Bagh, 4.5 km)</span>
+                  <span class="text-pinkcity-rose">₹3,000 – ₹4,200</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">Cobalt-blue palace interiors; Gnocchi Sorrentina, Penne Arrabbiata & Tiramisu (soft pasta is great for Adi).</p>
+              </div>
+              <div class="bg-white p-2.5 rounded-lg border border-pink-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option B: Cinnamon at Jai Mahal Palace (Civil Lines, 2.2 km)</span>
+                  <span class="text-pinkcity-rose">₹3,500 – ₹5,000</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">Closer to ITC Rajputana; regal indoor dining celebrating four royal Indian cuisines with mild kid-friendly khichdi/biryani.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- DAY 4: THURSDAY, DEC 3, 2026 -->
+    <!-- ========================================================= -->
+    <section id="day4" class="scroll-mt-20 space-y-6">
+      <div class="bg-gradient-to-r from-pinkcity-deepRose via-pinkcity-magenta to-amber-600 text-white rounded-2xl p-5 sm:p-6 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <span class="text-xs font-bold uppercase tracking-widest bg-white/20 px-2.5 py-1 rounded-lg">Day 4 • Thursday, Dec 3, 2026</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-2">Peacock Morning, Checkout & Sweet Departure</h2>
-          <p class="text-pink-100 text-sm mt-1">Courtyard peacock spotting, steamed idli breakfast & packed mithai boxes</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-2">Peacock Morning, Garden Stroll, 12 PM Checkout & Sweets</h2>
+          <p class="text-pink-100 text-sm mt-1">Partly Sunny 24°C / Low 11°C • Relaxed final morning & ₹0 Bonvoy room checkout</p>
         </div>
-        <div class="bg-white/15 backdrop-blur-sm rounded-xl px-4 py-2.5 text-xs sm:text-sm border border-white/20">
+        <div class="bg-white/15 backdrop-blur-sm rounded-xl px-4 py-2.5 text-xs sm:text-sm border border-white/25">
           <p class="font-semibold">🕛 Check-out: 12:00 PM</p>
-          <p class="text-pink-100">₹0 Room & GST Folio</p>
+          <p class="text-pink-100">Confirm ₹0 Room & GST Folio</p>
         </div>
       </div>
 
+      <!-- DAY 4 SUMMARY TENTATIVE ITINERARY TABLE -->
+      <div class="bg-white rounded-2xl border border-pink-200 shadow-sm overflow-hidden">
+        <div class="bg-pinkcity-blushCard px-4 sm:px-6 py-3 border-b border-pink-200 flex items-center justify-between">
+          <h3 class="font-serif text-lg font-bold text-pinkcity-deepRose">📋 Day 4 Summary Tentative Schedule</h3>
+          <span class="text-xs font-semibold text-pinkcity-magenta">Courtyard → MI Road → 12 PM Checkout</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-pink-50/80 text-pinkcity-deepRose border-b border-pink-200">
+                <th class="py-3 px-4 font-bold whitespace-nowrap">Time Slot</th>
+                <th class="py-3 px-4 font-bold">Activity / Sequenced Stop</th>
+                <th class="py-3 px-4 font-bold">Travel Direction & Distance</th>
+                <th class="py-3 px-4 font-bold whitespace-nowrap">Duration</th>
+                <th class="py-3 px-4 font-bold">Meal / Winter Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-pink-100">
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">8:15 AM – 9:00 AM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Morning Peacock Spotting at ITC Rajputana</td>
+                <td class="py-3 px-4 text-slate-600">Central Red-Brick Lawns, ITC Rajputana</td>
+                <td class="py-3 px-4 whitespace-nowrap">45 mins</td>
+                <td class="py-3 px-4 text-slate-700">Bundle Adi in jacket; wild peacocks roam lawns in morning sun</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">9:15 AM – 10:00 AM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Non-Oily Steamed Idli & Sambar Rice Breakfast</td>
+                <td class="py-3 px-4 text-slate-600">1.5 km East to Deccan Queen / Dasaprakash (MI Rd)</td>
+                <td class="py-3 px-4 whitespace-nowrap">45 mins</td>
+                <td class="py-3 px-4 text-slate-700">Steamed Idlis, Sambar Rice & Filter Coffee (₹500–₹800)</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">10:15 AM – 11:15 AM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Optional Morning Stop: Central Park OR Anokhi</td>
+                <td class="py-3 px-4 text-slate-600">1.8 km South to C-Scheme (5 min cab)</td>
+                <td class="py-3 px-4 whitespace-nowrap">60 mins</td>
+                <td class="py-3 px-4 text-slate-700">Stroller walk in sunny Central Park or quick boutique shopping</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">11:30 AM – 12:00 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Pack Bags & Express Checkout (12:00 PM)</td>
+                <td class="py-3 px-4 text-slate-600">Return 2.5 km West to ITC Rajputana</td>
+                <td class="py-3 px-4 whitespace-nowrap">30 mins</td>
+                <td class="py-3 px-4 text-slate-700">92,000 Bonvoy points cover room & GST (₹0 room balance)</td>
+              </tr>
+              <tr class="hover:bg-pink-50/40">
+                <td class="py-3 px-4 font-semibold text-pinkcity-magenta whitespace-nowrap">12:15 PM – 1:30 PM</td>
+                <td class="py-3 px-4 font-bold text-slate-900">Farewell Lunch & Mithai Souvenir Pickup</td>
+                <td class="py-3 px-4 text-slate-600">600m North to Rawat Misthan Bhandar (Station Rd)</td>
+                <td class="py-3 px-4 whitespace-nowrap">75 mins</td>
+                <td class="py-3 px-4 text-slate-700">Kadhi-Chawal / Thali + sealed Mawa Kachori boxes (₹700–₹1,100)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- DAY 4 DETAILED CARDS -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- Morning & Checkout Column -->
-        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-4">
-          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
-            <h3 class="font-serif text-xl font-bold text-royal-peacockDark flex items-center gap-2">
-              <span>🦚</span> Morning Leisure & Checkout
-            </h3>
-            <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Relaxed Finale</span>
-          </div>
-
-          <div class="space-y-4">
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
-              <h4 class="font-bold text-slate-900">1. Morning Peacock Spotting at ITC Rajputana</h4>
-              <p class="text-xs text-slate-500 mt-1">⏰ 7:30 AM – 9:00 AM • Central Red-Brick Lawns</p>
-              <p class="text-sm text-slate-700 mt-2">Stroll through the lush palace courtyards with Adi—wild peacocks frequently roam the hotel lawns in the crisp morning sunshine.</p>
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/80 shadow-sm space-y-4">
+          <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose border-b border-pink-100 pb-3 flex items-center gap-2">
+            <span>🦚</span> Departure Morning Sequence
+          </h3>
+          <div class="space-y-3.5 text-sm">
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <h4 class="font-bold text-slate-900">1. ITC Rajputana Courtyard Walk (8:15 AM • 45 mins)</h4>
+              <p class="text-slate-700 mt-1">Enjoy a quiet morning stroll through the hotel’s red-brick archways and fountains where wild peacocks gather—a magical memory for 2-year-old Adi.</p>
             </div>
-
-            <div class="p-3.5 rounded-xl bg-royal-sandstone border border-pink-200/60">
-              <h4 class="font-bold text-slate-900">2. 12:00 PM Checkout & Travel Sweets Pickup</h4>
-              <p class="text-xs text-slate-500 mt-1">⏰ Confirm ₹0 Room Folio at Reception</p>
-              <p class="text-sm text-slate-700 mt-2">Complete express checkout (92,000 Bonvoy points cover room + GST) and stop 600m away at Rawat Misthan Bhandar for lunch and fresh mithai boxes for home.</p>
+            <div class="p-3.5 rounded-xl bg-pinkcity-blush border border-pink-200/70">
+              <h4 class="font-bold text-slate-900">2. Central Park Stroll or Anokhi Store (10:15 AM • 60 mins)</h4>
+              <p class="text-slate-700 mt-1">Right after breakfast on MI Road, head 1.8 km south to C-Scheme for a sunny walk along Central Park’s flat paved track or pick up fixed-price block-printed cotton clothes at Anokhi before returning for your 12:00 PM checkout.</p>
             </div>
           </div>
         </div>
 
-        <!-- Food Column -->
-        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-4">
-          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
-            <h3 class="font-serif text-xl font-bold text-royal-peacockDark flex items-center gap-2">
-              <span>🍽️</span> Outside Meal Plan
-            </h3>
-            <span class="text-xs font-semibold text-royal-terracottaDark bg-royal-terracottaLight px-2.5 py-1 rounded-full">Est. ₹1,200–₹1,900</span>
-          </div>
-
-          <div class="space-y-4">
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/80 shadow-sm space-y-4">
+          <h3 class="font-serif text-xl font-bold text-pinkcity-deepRose border-b border-pink-100 pb-3 flex items-center gap-2">
+            <span>🍽️</span> Day 4 Breakfast & Farewell Lunch Options
+          </h3>
+          <div class="space-y-3.5 text-sm">
             <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Breakfast • Non-Oily Rice Pick</span>
-                  <h4 class="font-bold text-slate-900 text-base">Deccan Queen / Dasaprakash (MI Road)</h4>
-                </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-emerald-300 px-2.5 py-1 rounded-lg shrink-0">₹500 – ₹800</span>
+              <div class="flex justify-between font-bold text-slate-900">
+                <span>Breakfast (9:15 AM): Deccan Queen / Dasaprakash (MI Rd)</span>
+                <span class="text-emerald-800">₹500 – ₹800</span>
               </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 ~1.5 km from hotel</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Warm <em>Steamed Idlis</em>, comforting <em>Sambar Rice</em>, Plain Uttapam & South Indian Filter Coffee before packing up.</p>
+              <p class="text-xs text-slate-700 mt-1"><strong>Non-Oily Rice Pick:</strong> Warm <em>Steamed Idlis</em>, comforting <em>Sambar Rice</em>, Plain Uttapam & South Indian Filter Coffee just 1.5 km from ITC Rajputana.</p>
             </div>
 
-            <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/80">
-              <div class="flex justify-between items-start gap-2">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Lunch & Takeaway Boxes</span>
-                  <h4 class="font-bold text-slate-900 text-base">Rawat Misthan Bhandar (Station Road)</h4>
+            <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/80 space-y-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Farewell Lunch Options (12:15 PM)</span>
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option A: Rawat Misthan Bhandar (Station Rd, 600m)</span>
+                  <span class="text-pinkcity-rose">₹700 – ₹1,100</span>
                 </div>
-                <span class="text-xs font-bold bg-white text-slate-800 border border-amber-300 px-2.5 py-1 rounded-lg shrink-0">₹700 – ₹1,100</span>
+                <p class="text-xs text-slate-600 mt-0.5">Hot Kadhi-Chawal or Dal-Baati Thali, plus freshly packed travel boxes of <em>Mawa Kachori</em> & Ghewar.</p>
               </div>
-              <p class="text-xs text-slate-500 mt-0.5">📍 ~600m from ITC Rajputana</p>
-              <p class="text-sm text-slate-700 mt-2"><strong>Best to Have:</strong> Hot Kadhi-Chawal or Dal-Baati Thali for lunch, plus sealed travel boxes of <em>Mawa Kachori</em> & Ghewar.</p>
+              <div class="bg-white p-2.5 rounded-lg border border-amber-200">
+                <div class="flex justify-between font-bold text-slate-900">
+                  <span>Option B: Peshawri at ITC Rajputana (In-Hotel Splurge)</span>
+                  <span class="text-pinkcity-rose">₹4,500 – ₹5,500</span>
+                </div>
+                <p class="text-xs text-slate-600 mt-0.5">If you have a late flight/train, savor their legendary slow-cooked <em>Dal Bukhara</em> & tandoori breads right after checkout.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5: TRAVEL OPTIONS & SHOPPING GUIDE -->
-    <section id="travel-shop" class="scroll-mt-20 space-y-8">
-      <!-- Travel & Getting Around -->
+    <!-- ========================================================= -->
+    <!-- SECTION 5: TRAVEL & SOUVENIRS GUIDE (WITH ONLINE PRICES) -->
+    <!-- ========================================================= -->
+    <section id="travel-souvenirs" class="scroll-mt-20 space-y-8">
+      <!-- Travel Options -->
       <div class="space-y-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-royal-terracotta">Seamless Toddler Commutes</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-royal-peacockDark">Travel & Getting Around Jaipur</h2>
+          <span class="text-xs font-bold uppercase tracking-widest text-pinkcity-rose">Toddler-Friendly Commutes</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-pinkcity-deepRose">Travel & Getting Around Jaipur</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="bg-white rounded-2xl p-5 border-2 border-royal-terracotta/30 shadow-sm relative">
-            <span class="absolute top-4 right-4 text-[11px] font-bold bg-royal-terracotta text-white px-2.5 py-0.5 rounded-full">Best for Day 2</span>
+          <div class="bg-white rounded-2xl p-5 border-2 border-pinkcity-rose/35 shadow-sm relative">
+            <span class="absolute top-4 right-4 text-[11px] font-bold bg-pinkcity-rose text-white px-2.5 py-0.5 rounded-full">Essential for Day 2</span>
             <div class="text-3xl mb-2">🚙</div>
             <h3 class="font-bold text-lg text-slate-900">Full-Day Private AC Cab</h3>
-            <p class="text-sm font-extrabold text-royal-terracotta mt-1">₹2,200 – ₹3,000 / day (8 hrs / 80 km)</p>
+            <p class="text-sm font-extrabold text-pinkcity-rose mt-1">₹2,200 – ₹3,000 / day (8 hrs / 80 km)</p>
             <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Essential for Amber Fort & Jaigarh. Keeps Adi’s stroller, diaper bag, and extra woolens safely stored while giving him a quiet, climate-controlled space for afternoon naps.
+              Book via Uber Rentals or hotel travel desk for Day 2 (Amer Fort & Jaigarh). Keeps Adi’s stroller, winter jackets, and diaper bag safe while giving him a warm, quiet space for afternoon naps.
             </p>
           </div>
 
-          <div class="bg-white rounded-2xl p-5 border border-pink-200/70 shadow-sm">
+          <div class="bg-white rounded-2xl p-5 border border-pink-200/80 shadow-sm">
             <div class="text-3xl mb-2">📱</div>
             <h3 class="font-bold text-lg text-slate-900">Uber / Ola Premier Sedans</h3>
-            <p class="text-sm font-extrabold text-royal-terracotta mt-1">₹150 – ₹350 / point-to-point ride</p>
+            <p class="text-sm font-extrabold text-pinkcity-rose mt-1">₹150 – ₹350 / point-to-point ride</p>
             <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              Arrives within 3–5 minutes outside ITC Rajputana. Clean, spacious boot space for a folded stroller—ideal for morning C-Scheme breakfasts and evening dinners.
+              Arrives within 3–5 minutes outside ITC Rajputana. Clean sedan boots fit a folded stroller easily—perfect for Days 1, 3, and 4 city hops.
             </p>
           </div>
 
-          <div class="bg-white rounded-2xl p-5 border border-pink-200/70 shadow-sm">
-            <div class="text-3xl mb-2">🅿️</div>
-            <h3 class="font-bold text-lg text-slate-900">Hotel Valet & Walled City Autos</h3>
+          <div class="bg-white rounded-2xl p-5 border border-pink-200/80 shadow-sm">
+            <div class="text-3xl mb-2">🛺</div>
+            <h3 class="font-bold text-lg text-slate-900">Walled City E-Rickshaws & Hotel Valet</h3>
             <p class="text-sm font-extrabold text-emerald-700 mt-1">₹0 Hotel Valet • ₹50–₹150 E-Rickshaw</p>
             <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-              ITC Rajputana includes <strong>complimentary on-site and valet parking</strong>. Inside the Walled City on Day 3, use nimble e-rickshaws between Hawa Mahal, City Palace & LMB.
+              ITC Rajputana provides <strong>complimentary on-site and valet parking</strong>. Inside Johari/Bapu Bazaar on Day 3, use battery e-rickshaws between gates.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Shopping Guide -->
+      <!-- Souvenirs Guide with Online / Retail Benchmark Prices -->
       <div class="space-y-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-royal-terracotta">Authentic Pink City Finds</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-royal-peacockDark">Curated Shopping Guide</h2>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-pinkcity-rose">Authentic Keepsakes & Price Benchmarks</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-pinkcity-deepRose">Jaipur Souvenir Guide (with Online / Retail Prices)</h2>
+          </div>
+          <span class="text-xs font-semibold text-pinkcity-peacock bg-pinkcity-peacockLight px-3 py-1.5 rounded-xl">
+            💡 Tip: Use online prices as your bargaining anchor in bazaars!
+          </span>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm">
-            <span class="text-xs font-bold text-royal-terracotta uppercase">Johari Bazaar</span>
-            <h4 class="font-bold text-slate-900 text-base mt-1">Kundan Jewelry & Bandhani</h4>
-            <p class="text-sm text-slate-600 mt-1.5">Famous for Kundan & Meenakari jewelry, silver trinkets, and vibrant tie-dye Bandhani dupattas & sarees.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start gap-2">
+                <span class="text-xs font-bold text-pinkcity-rose uppercase">Bapu Bazaar / Chaura Rasta</span>
+                <span class="text-xs font-extrabold bg-pink-100 text-pinkcity-deepRose px-2.5 py-0.5 rounded-md">₹3,350 – ₹5,500</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-base mt-1.5">1. Jaipuri Mulmul Hand-Block Razai (Quilt)</h4>
+              <p class="text-sm text-slate-600 mt-1.5">World-famous feather-light pure cotton-filled muslin quilts (weighing just ~1–1.5 kg yet super warm). Ask shops to vacuum-compress it so it fits inside a cabin suitcase!</p>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-pink-50">Online benchmark (Jaipur Fabric / Jaypore): ~₹3,350–₹5,500 (Double)</p>
           </div>
 
-          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm">
-            <span class="text-xs font-bold text-royal-terracotta uppercase">Bapu Bazaar</span>
-            <h4 class="font-bold text-slate-900 text-base mt-1">Jaipuri Razai & Mojari Juttis</h4>
-            <p class="text-sm text-slate-600 mt-1.5">Feather-light cotton <em>Jaipuri Razai</em> quilts (ask for vacuum-packing for easy luggage fit!) and colorful embroidered Mojari footwear.</p>
+          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start gap-2">
+                <span class="text-xs font-bold text-pinkcity-peacock uppercase">Kripal Kumbh / Amer Rd</span>
+                <span class="text-xs font-extrabold bg-pink-100 text-pinkcity-deepRose px-2.5 py-0.5 rounded-md">₹350 – ₹2,500</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-base mt-1.5">2. Jaipur Blue Pottery (Quartz Ware)</h4>
+              <p class="text-sm text-slate-600 mt-1.5">Turquoise-and-cobalt hand-painted coasters (₹400–₹700/set), soap dispensers (₹450), serving bowls, and decorative wall plates crafted without clay.</p>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-pink-50">Online benchmark (iTokri / Fabindia): ₹350 (coasters) – ₹2,500 (vases)</p>
           </div>
 
-          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm">
-            <span class="text-xs font-bold text-emerald-700 uppercase">C-Scheme (Fixed Price)</span>
-            <h4 class="font-bold text-slate-900 text-base mt-1">Anokhi Hand-Block Prints</h4>
-            <p class="text-sm text-slate-600 mt-1.5">Relaxed, zero-haggling boutique shopping for organic Sanganeri block-printed kurtas, toddler cotton sets for Adi, and home linens.</p>
+          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start gap-2">
+                <span class="text-xs font-bold text-pinkcity-rose uppercase">Maniharon ka Rasta / Johari</span>
+                <span class="text-xs font-extrabold bg-pink-100 text-pinkcity-deepRose px-2.5 py-0.5 rounded-md">₹250 – ₹1,200</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-base mt-1.5">3. Handmade Lac Bangles & Kundan Trinkets</h4>
+              <p class="text-sm text-slate-600 mt-1.5">Traditional stone-studded lac bangles made live by artisans in Tripolia Bazaar, plus lightweight Meenakari jhumkas for Nilanjana.</p>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-pink-50">Online benchmark: ₹250–₹600 (Lac set) • ₹800–₹2,500 (Meenakari)</p>
           </div>
 
-          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm">
-            <span class="text-xs font-bold text-amber-700 uppercase">LMB & Rawat</span>
-            <h4 class="font-bold text-slate-900 text-base mt-1">Ghewar & Mawa Kachori</h4>
-            <p class="text-sm text-slate-600 mt-1.5">Pick up freshly sealed travel boxes of <strong>Paneer/Malai Ghewar</strong>, dry-fruit <strong>Mawa Kachori</strong>, and Bikaneri namkeens on Day 4.</p>
+          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start gap-2">
+                <span class="text-xs font-bold text-pinkcity-rose uppercase">Bapu Bazaar / Ramganj</span>
+                <span class="text-xs font-extrabold bg-pink-100 text-pinkcity-deepRose px-2.5 py-0.5 rounded-md">₹600 – ₹1,800</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-base mt-1.5">4. Embroidered Leather Mojari / Juttis</h4>
+              <p class="text-sm text-slate-600 mt-1.5">Soft camel-leather juttis with colorful threadwork and cushioned soles—including adorable miniature pairs for 2-year-old Adi (₹350–₹500)!</p>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-pink-50">Online benchmark (Needledust / Coral Haze style): ₹750–₹1,800</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start gap-2">
+                <span class="text-xs font-bold text-emerald-700 uppercase">Anokhi / Gulabchand (Fixed)</span>
+                <span class="text-xs font-extrabold bg-pink-100 text-pinkcity-deepRose px-2.5 py-0.5 rounded-md">₹900 – ₹2,800</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-base mt-1.5">5. Sanganeri & Bagru Hand-Block Prints</h4>
+              <p class="text-sm text-slate-600 mt-1.5">Organic vegetable-dyed cotton kurtas for Mahim & Nilanjana, matching toddler kurta sets for Adi (₹850–₹1,200), and block-printed table runners.</p>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-pink-50">Online / Boutique fixed price: ₹900 (kids) – ₹2,800 (adult sets)</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-pink-200/80 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start gap-2">
+                <span class="text-xs font-bold text-amber-800 uppercase">LMB & Rawat (Sealed Boxes)</span>
+                <span class="text-xs font-extrabold bg-pink-100 text-pinkcity-deepRose px-2.5 py-0.5 rounded-md">₹600 – ₹1,200 / kg</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-base mt-1.5">6. Edible Souvenirs: Ghewar, Mawa Kachori & Namkeen</h4>
+              <p class="text-sm text-slate-600 mt-1.5">Travel-sealed boxes of <strong>Malai/Paneer Ghewar</strong> (~₹800–₹1,100/kg), dry-fruit <strong>Mawa Kachori</strong> (~₹60–₹80/pc), and spicy Rajasthani Dal Moth.</p>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-pink-50">Online benchmark (LMB / Rawat shipping): ₹750–₹1,200 per box</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 6: INTERACTIVE PACKING CHECKLIST & OUT-OF-POCKET BUDGET ESTIMATOR -->
-    <section id="packing" class="scroll-mt-20 space-y-8">
+    <!-- ========================================================= -->
+    <!-- SECTION 6: COMPREHENSIVE PACKING CHECKLIST & BUDGET ESTIMATOR -->
+    <!-- ========================================================= -->
+    <section id="packing-budget" class="scroll-mt-20 space-y-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
-        <!-- Interactive Packing Checklist (7 cols) -->
-        <div class="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-6 border border-pink-200/70 shadow-sm space-y-5">
+        <!-- COMPREHENSIVE PACKING CHECKLIST (7 Columns) -->
+        <div class="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-6 border border-pink-200 shadow-sm space-y-5">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-pink-100 pb-4">
             <div>
-              <span class="text-xs font-bold uppercase tracking-widest text-royal-terracotta">Auto-Saved Checklist</span>
-              <h2 class="font-serif text-2xl font-bold text-royal-peacockDark">Packing List (Mahim, Nilanjana & Adi)</h2>
+              <span class="text-xs font-bold uppercase tracking-widest text-pinkcity-rose">Auto-Saved Interactive Checklist</span>
+              <h2 class="font-serif text-2xl font-bold text-pinkcity-deepRose">Comprehensive Packing List</h2>
             </div>
-            <button id="reset-checklist" type="button" class="text-xs font-semibold text-slate-500 hover:text-royal-terracotta underline">
+            <button id="reset-checklist" type="button" class="text-xs font-semibold text-slate-500 hover:text-pinkcity-rose underline">
               Reset All
             </button>
           </div>
 
           <!-- Progress Bar -->
-          <div class="bg-royal-sandstone p-3.5 rounded-xl border border-pink-200/70">
-            <div class="flex justify-between text-xs font-bold text-royal-peacockDark mb-1.5">
+          <div class="bg-pinkcity-blush p-3.5 rounded-xl border border-pink-200/80">
+            <div class="flex justify-between text-xs font-bold text-pinkcity-deepRose mb-1.5">
               <span>Packing Progress</span>
-              <span id="packing-progress-text">0 / 15 Packed (0%)</span>
+              <span id="packing-progress-text">0 / 24 Packed (0%)</span>
             </div>
-            <div class="w-full bg-pink-200/60 h-2.5 rounded-full overflow-hidden">
-              <div id="packing-progress-bar" class="bg-gradient-to-r from-royal-terracotta to-royal-marigold h-full rounded-full transition-all duration-300" style="width: 0%"></div>
+            <div class="w-full bg-pink-200/70 h-2.5 rounded-full overflow-hidden">
+              <div id="packing-progress-bar" class="bg-gradient-to-r from-pinkcity-rose to-pinkcity-marigold h-full rounded-full transition-all duration-300" style="width: 0%"></div>
             </div>
           </div>
 
-          <!-- Categorized Checklist -->
           <div class="space-y-5 text-sm">
-            <!-- Category 1: 2-Year-Old Adi -->
+            <!-- CATEGORY 1: MAHIM'S PERSONAL, THYROID & MIGRAINE MEDICATIONS -->
             <div class="space-y-2">
-              <h4 class="font-bold text-royal-peacockDark text-xs uppercase tracking-wider flex items-center gap-1.5 bg-royal-peacockLight px-3 py-1.5 rounded-lg">
-                <span>👶</span> 2-Year-Old Adi (Warm Layers, Stroller & Snacks)
+              <h4 class="font-bold text-pinkcity-deepRose text-xs uppercase tracking-wider flex items-center gap-1.5 bg-pinkcity-blushCard px-3 py-1.5 rounded-lg border border-pink-200">
+                <span>💊</span> Mahim's Daily Thyroid & Migraine Rescue Kit (Carry in Day Bag!)
               </h4>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adi-warm" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Warm fleece jackets, thermal inners & beanie (11°C–12°C nights)</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="med-thyronorm" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Thyronorm (Levothyroxine)</strong> strip + extra 2 days buffer (take ~8:15 AM empty stomach)</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adi-stroller" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Lightweight foldable umbrella stroller + receiving blanket</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="med-rizatriptan" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Rizatriptan (5mg/10mg ODT)</strong> migraine abortive tablets in wallet/daypack</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adi-carrier" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Ergonomic baby carrier (for Amber Fort steps)</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="med-migraine-support" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Migraine Backup:</strong> Naproxen / Paracetamol + Ondansetron (anti-nausea) + Pantoprazole</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adi-snacks" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Insulated sippy cup, milk/formula & familiar dry snacks</span>
-                </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adi-meds" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Pediatric med kit (paracetamol, ORS, nasal saline, band-aids)</span>
-                </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adi-diapers" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Diapers, water wipes, baby moisturizer & SPF 50 sunscreen</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="med-glare" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Polarized UV400 Sunglasses</strong> + cooling migraine gel patch (prevents fort sun glare triggers)</span>
                 </label>
               </div>
             </div>
 
-            <!-- Category 2: Mahim & Nilanjana -->
+            <!-- CATEGORY 2: FAMILY & PEDIATRIC EMERGENCY MEDICATIONS (ADI & ADULTS) -->
             <div class="space-y-2">
-              <h4 class="font-bold text-royal-terracottaDark text-xs uppercase tracking-wider flex items-center gap-1.5 bg-royal-terracottaLight px-3 py-1.5 rounded-lg">
-                <span>🧳</span> Mahim & Nilanjana Apparel & Care
+              <h4 class="font-bold text-rose-900 text-xs uppercase tracking-wider flex items-center gap-1.5 bg-rose-100/80 px-3 py-1.5 rounded-lg border border-rose-200">
+                <span>🩺</span> Family & Pediatric Emergency First-Aid Kit (Adi & Adults)
               </h4>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adult-day" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Breathable cottons & sunglasses for 23°C–24°C sunny days</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="em-fever" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Fever & Pain:</strong> Pediatric Paracetamol drops/syrup (Calpol) + Ibuprofen + digital thermometer</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adult-night" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Light woolens, cardigans or shawl for chilly 11°C evenings</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="em-stomach" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Tummy & Hydration:</strong> WHO ORS sachets, Enterogermina/probiotic vials & Domperidone drops</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adult-shoes" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Cushioned walking sneakers & easy slip-on socks</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="em-cold" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Dry Winter Air / Cold:</strong> Nasoclear saline nasal drops, baby aspirator & Cetirizine syrup/tabs</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="adult-care" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Lip balm, moisturizer, sunscreen & hand sanitizer</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="em-firstaid" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>First Aid:</strong> Waterproof band-aids, Betadine/antiseptic ointment, Vicks BabyRub & mosquito roll-on</span>
                 </label>
               </div>
             </div>
 
-            <!-- Category 3: Documents & Tech -->
+            <!-- CATEGORY 3: WINTER SKIN & SUN ESSENTIALS -->
             <div class="space-y-2">
-              <h4 class="font-bold text-amber-900 text-xs uppercase tracking-wider flex items-center gap-1.5 bg-royal-marigoldLight px-3 py-1.5 rounded-lg">
-                <span>🪪</span> Documents & Tech
+              <h4 class="font-bold text-amber-900 text-xs uppercase tracking-wider flex items-center gap-1.5 bg-amber-100/80 px-3 py-1.5 rounded-lg border border-amber-200">
+                <span>🧴</span> Winter Skin & Sun Protection Essentials (Dry Rajasthan Air)
               </h4>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="doc-ids" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Mahim & Nilanjana Gov IDs + Adi’s birth certificate copy</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="skin-ceramide" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Heavy Ceramide Moisturizer / Cold Cream</strong> (Cetaphil / Bioderma / Nivea) for dry 11°C nights</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="doc-bonvoy" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Marriott Bonvoy App (#74029921) & Amex card</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="skin-baby" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Adi's Winter Skincare:</strong> Baby face cream (Sebamed/Aveeno), diaper rash cream & gentle wipes</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="tech-power" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>10,000mAh power bank, wall chargers & cables</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="skin-spf" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>SPF 50+ PA++++ Broad-Spectrum Sunscreen</strong> (essential during 10 AM–4 PM fort tours)</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="tech-tote" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Foldable duffel tote for Johari/Bapu Bazaar shopping</span>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="skin-lips" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span><strong>Hydrating Lip Balms (Vaseline / SPF lip balm)</strong>, hand cream & pocket hand sanitizer</span>
                 </label>
-                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/50 cursor-pointer">
-                  <input type="checkbox" data-item="tech-upi" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-royal-terracotta focus:ring-royal-terracotta" />
-                  <span>Small ₹50/₹100 cash notes for e-rickshaws & bazaar tips</span>
+              </div>
+            </div>
+
+            <!-- CATEGORY 4: 2-YEAR-OLD ADI'S WINTER LAYERS & GEAR -->
+            <div class="space-y-2">
+              <h4 class="font-bold text-pinkcity-peacock text-xs uppercase tracking-wider flex items-center gap-1.5 bg-pinkcity-peacockLight px-3 py-1.5 rounded-lg border border-teal-200">
+                <span>👶</span> 2-Year-Old Adi's Winter Layers, Stroller & Comfort Gear
+              </h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="adi-warm" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span>2 zip-up fleece/quilted jackets, 2 thermal inner sets, warm socks & knit beanie (11°C evenings)</span>
+                </label>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="adi-day" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span>4 full-sleeve cotton outfits & sun hat for 23°C–24°C sunny afternoons</span>
+                </label>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="adi-stroller" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span>Lightweight foldable umbrella stroller + warm stroller blanket + ergonomic baby carrier</span>
+                </label>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="adi-food" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span>Insulated steel sippy bottle, milk/formula, dry snacks (makhana, biscuits) & disposable bibs</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- CATEGORY 5: MAHIM & NILANJANA APPAREL, DOCUMENTS & TECH -->
+            <div class="space-y-2">
+              <h4 class="font-bold text-slate-800 text-xs uppercase tracking-wider flex items-center gap-1.5 bg-slate-100 px-3 py-1.5 rounded-lg border border-slate-200">
+                <span>🧳</span> Mahim & Nilanjana Apparel, IDs & Travel Tech
+              </h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="adult-clothes" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span>Breathable cottons for daytime + warm cardigans, pullover & Pashmina shawl for nights</span>
+                </label>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="adult-shoes" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span>Cushioned walking sneakers + easy slip-on socks (for temple visits like Birla Mandir)</span>
+                </label>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="doc-ids" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span>Mahim & Nilanjana Gov IDs + Adi's birth certificate copy + Bonvoy Conf #74029921</span>
+                </label>
+                <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-pink-50/60 cursor-pointer">
+                  <input type="checkbox" data-item="tech-bag" class="pack-checkbox mt-0.5 w-4 h-4 rounded text-pinkcity-rose focus:ring-pinkcity-rose" />
+                  <span>10,000mAh power bank, chargers, ₹50/₹100 cash notes & foldable duffel for souvenirs</span>
                 </label>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Interactive Out-of-Pocket Budget Estimator (5 cols) -->
-        <div class="lg:col-span-5 bg-royal-peacockDark text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-5">
+        <!-- DETAILED INTERACTIVE BUDGET ESTIMATOR (5 Columns) -->
+        <div class="lg:col-span-5 bg-pinkcity-deepRose text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-5">
           <div class="border-b border-pink-200/20 pb-4">
-            <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Live Cost Calculator</span>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Itemized Live Cost Calculator</span>
             <h2 class="font-serif text-2xl font-bold mt-1">Out-of-Pocket Budget Estimator</h2>
             <p class="text-xs text-pink-100 mt-1">ITC Rajputana (3 Nights): <strong class="text-emerald-300">₹0 (92,000 Bonvoy Points)</strong></p>
           </div>
 
-          <!-- Interactive Toggles & Sliders -->
           <div class="space-y-4 text-sm">
-            <!-- Meals Toggle -->
+            <!-- 1. Dining Tier Toggle -->
             <div>
               <label class="block text-xs font-semibold uppercase tracking-wider text-amber-200 mb-1.5">
-                1. Outside Meals (Steamed Breakfasts + Lunches/Dinners)
+                1. Outside Meals (All 10 Meals • Nov 30 – Dec 3)
               </label>
               <div class="grid grid-cols-2 gap-2">
-                <button type="button" data-dining="balanced" class="dining-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-royal-terracotta text-white border border-pink-300 transition">
+                <button type="button" data-dining="balanced" class="dining-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-pinkcity-rose text-white border border-pink-300 transition">
                   Mid-Range (~₹15,400)
                 </button>
                 <button type="button" data-dining="splurge" class="dining-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-white/10 text-pink-100 border border-white/15 hover:bg-white/20 transition">
-                  Upper Range (~₹22,400)
+                  Upper / Splurge (~₹22,400)
                 </button>
               </div>
-              <p class="text-[11px] text-pink-200 mt-1">Covers all 10 outside meals across Nov 30 – Dec 3 (incl. 1135 AD & Bar Palladio).</p>
+              <p id="dining-breakdown-note" class="text-[11px] text-pink-200 mt-1.5">
+                Includes 3 steamed rice breakfasts (~₹1,500) + 7 lunches & dinners incl. 1135 AD & Bar Palladio (~₹13,900).
+              </p>
             </div>
 
-            <!-- Cabs Toggle -->
+            <!-- 2. Transport Tier Toggle -->
             <div>
               <label class="block text-xs font-semibold uppercase tracking-wider text-amber-200 mb-1.5">
-                2. Cabs & Local Transport
+                2. Cabs, Uber & Walled City Autos
               </label>
               <div class="grid grid-cols-2 gap-2">
-                <button type="button" data-transport="mixed" class="transport-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-royal-terracotta text-white border border-pink-300 transition">
+                <button type="button" data-transport="mixed" class="transport-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-pinkcity-rose text-white border border-pink-300 transition">
                   1-Day Cab + Uber (~₹4,200)
                 </button>
                 <button type="button" data-transport="fullcab" class="transport-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-white/10 text-pink-100 border border-white/15 hover:bg-white/20 transition">
-                  3-Day Private SUV (~₹7,800)
+                  3-Day Dedicated SUV (~₹7,800)
                 </button>
               </div>
+              <p id="transport-breakdown-note" class="text-[11px] text-pink-200 mt-1.5">
+                Day 2 full-day AC cab for Amer/Jaigarh (₹2,500) + Uber/e-rickshaws on Days 1, 3, 4 (₹1,700).
+              </p>
             </div>
 
-            <!-- Entry Tickets Toggle -->
-            <div class="flex items-center justify-between bg-white/10 p-3 rounded-xl border border-pink-200/20">
-              <div>
-                <p class="text-xs font-bold text-white">Include Jaigarh Fort Add-On?</p>
-                <p class="text-[11px] text-pink-200">Core sights (Amber, City Palace, Hawa Mahal, Jantar Mantar, Albert Hall) = ₹1,500 for 2 adults (Adi free)</p>
+            <!-- 3. Monument Entry Tickets Selector -->
+            <div class="bg-white/10 p-3.5 rounded-xl border border-pink-200/20 space-y-2">
+              <div class="flex items-center justify-between">
+                <p class="text-xs font-bold text-amber-200 uppercase tracking-wider">3. Monument Tickets (2 Adults, Adi Free)</p>
+                <span id="ticket-badge" class="text-xs font-bold text-white bg-white/15 px-2 py-0.5 rounded">₹1,900</span>
               </div>
-              <input type="checkbox" id="extra-fort-toggle" checked class="w-5 h-5 rounded text-royal-marigold focus:ring-royal-marigold cursor-pointer" />
+              <label class="flex items-center justify-between text-xs text-pink-100 cursor-pointer pt-1">
+                <span>Include Jaigarh Fort (₹150 × 2 = ₹300)</span>
+                <input type="checkbox" id="extra-fort-toggle" checked class="w-4 h-4 rounded text-pinkcity-marigold focus:ring-pinkcity-marigold cursor-pointer" />
+              </label>
+              <label class="flex items-center justify-between text-xs text-pink-100 cursor-pointer">
+                <span>Include Patrika Gate (₹10 × 2 = ₹20)</span>
+                <input type="checkbox" id="patrika-toggle" checked class="w-4 h-4 rounded text-pinkcity-marigold focus:ring-pinkcity-marigold cursor-pointer" />
+              </label>
+              <p class="text-[10px] text-pink-200 pt-0.5">
+                Base sights (2 adults): Amber (₹400) + City Palace (₹600) + Hawa Mahal (₹200) + Jantar Mantar (₹200) + Albert Hall (₹200) = ₹1,600.
+              </p>
             </div>
 
-            <!-- Shopping Slider -->
-            <div class="bg-white/10 p-3.5 rounded-xl border border-pink-200/20 space-y-2.5 relative z-10">
+            <!-- 4. Interactive Shopping & Souvenirs Slider -->
+            <div class="bg-white/10 p-3.5 rounded-xl border border-pink-200/20 space-y-2.5">
               <div class="flex justify-between items-center text-xs">
-                <label for="shopping-slider" class="font-bold text-amber-200 uppercase tracking-wider">3. Shopping & Mithai Budget</label>
-                <span id="shopping-slider-val" class="font-extrabold text-white text-sm bg-royal-terracotta px-2.5 py-0.5 rounded-lg">₹5,000</span>
+                <label for="shopping-slider" class="font-bold text-amber-200 uppercase tracking-wider">4. Shopping & Souvenir Budget</label>
+                <span id="shopping-slider-val" class="font-extrabold text-white text-sm bg-pinkcity-rose px-2.5 py-0.5 rounded-lg">₹6,000</span>
               </div>
-              <input type="range" id="shopping-slider" min="0" max="25000" step="1000" value="5000" class="w-full relative z-20 pointer-events-auto touch-pan-x" />
-              <div class="flex justify-between gap-1.5 text-[10px] text-pink-200 pt-0.5">
-                <button type="button" data-shop-preset="0" class="shop-preset-btn px-2 py-1 rounded bg-white/10 hover:bg-white/20 text-pink-100 transition">₹0 (Sightseeing)</button>
-                <button type="button" data-shop-preset="5000" class="shop-preset-btn px-2 py-1 rounded bg-white/10 hover:bg-white/20 text-pink-100 transition">₹5k (Mithai)</button>
-                <button type="button" data-shop-preset="10000" class="shop-preset-btn px-2 py-1 rounded bg-white/10 hover:bg-white/20 text-pink-100 transition">₹10k (Razai)</button>
-                <button type="button" data-shop-preset="25000" class="shop-preset-btn px-2 py-1 rounded bg-white/10 hover:bg-white/20 text-pink-100 transition">₹25k (Jewelry)</button>
+              <input type="range" id="shopping-slider" min="0" max="30000" step="1000" value="6000" aria-label="Shopping and souvenir budget slider" />
+              <div class="grid grid-cols-4 gap-1.5 text-[10px] pt-0.5">
+                <button type="button" data-shop-preset="0" class="shop-preset-btn py-1.5 px-1 rounded bg-white/10 hover:bg-white/25 text-pink-100 font-semibold transition">₹0 None</button>
+                <button type="button" data-shop-preset="6000" class="shop-preset-btn py-1.5 px-1 rounded bg-white/10 hover:bg-white/25 text-pink-100 font-semibold transition">₹6k Razai+Sweets</button>
+                <button type="button" data-shop-preset="12000" class="shop-preset-btn py-1.5 px-1 rounded bg-white/10 hover:bg-white/25 text-pink-100 font-semibold transition">₹12k Family Haul</button>
+                <button type="button" data-shop-preset="25000" class="shop-preset-btn py-1.5 px-1 rounded bg-white/10 hover:bg-white/25 text-pink-100 font-semibold transition">₹25k Jewelry+</button>
               </div>
+              <p id="shopping-suggestion-note" class="text-[11px] text-amber-200/95">
+                Covers: 1 Double Jaipuri Razai (~₹4,000) + LMB Ghewar & Rawat Mawa Kachori boxes (~₹2,000).
+              </p>
             </div>
           </div>
 
-          <!-- Summary Output Card -->
+          <!-- Itemized Summary Card -->
           <div class="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-amber-300/35 space-y-2">
             <div class="flex justify-between text-xs text-pink-100">
-              <span>ITC Rajputana (3 Nights • 92k Points)</span>
+              <span>ITC Rajputana (3 Nights • 92,000 Points)</span>
               <span class="font-bold text-emerald-300">₹0</span>
             </div>
             <div class="flex justify-between text-xs text-pink-100">
@@ -918,15 +1370,18 @@
             </div>
             <div class="flex justify-between text-xs text-pink-100">
               <span>Monument Tickets (2 Adults, Adi Free)</span>
-              <span id="est-tickets" class="font-bold text-white">₹1,800</span>
+              <span id="est-tickets" class="font-bold text-white">₹1,920</span>
             </div>
             <div class="flex justify-between text-xs text-pink-100">
-              <span>Shopping & Sweets Souvenirs</span>
-              <span id="est-shopping" class="font-bold text-white">₹5,000</span>
+              <span>Souvenirs & Mithai Boxes</span>
+              <span id="est-shopping" class="font-bold text-white">₹6,000</span>
             </div>
             <div class="border-t border-pink-200/25 pt-2.5 flex items-baseline justify-between">
-              <span class="text-sm font-bold text-amber-300">Total Est. Out-of-Pocket</span>
-              <span id="est-total" class="text-2xl font-extrabold text-white">₹26,400</span>
+              <div>
+                <span class="text-sm font-bold text-amber-300 block">Total Est. Out-of-Pocket</span>
+                <span id="est-per-day" class="text-[11px] text-pink-200">~₹6,880 / day average (4 days)</span>
+              </div>
+              <span id="est-total" class="text-2xl font-extrabold text-white">₹27,520</span>
             </div>
           </div>
         </div>
@@ -937,10 +1392,10 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-royal-peacockDark text-pink-100 border-t-4 border-royal-terracotta py-8 mt-12">
+  <footer class="bg-pinkcity-deepRose text-pink-100 border-t-4 border-pinkcity-rose py-8 mt-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
       <div>
-        <p class="font-serif text-base font-bold text-white">Jaipur Royal Family Itinerary: Mahim, Nilanjana & Adi</p>
+        <p class="font-serif text-base font-bold text-white">Royal Jaipur Family Getaway: Mahim, Nilanjana & Adi</p>
         <p class="text-pink-200 mt-0.5">ITC Rajputana, Jaipur • Nov 30 – Dec 3, 2026 • Conf #74029921</p>
       </div>
       <a href="#overview" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold transition">
@@ -958,7 +1413,7 @@
 
       const updateActiveNav = () => {
         let currentId = 'overview';
-        const scrollPos = window.scrollY + 130;
+        const scrollPos = window.scrollY + 135;
 
         sections.forEach((section) => {
           if (scrollPos >= section.offsetTop) {
@@ -976,8 +1431,8 @@
 
       window.addEventListener('scroll', updateActiveNav, { passive: true });
 
-      // 2. Interactive Packing Checklist with LocalStorage Persistence
-      const STORAGE_KEY = 'jaipur_2026_adi_packing_v1';
+      // 2. Comprehensive Interactive Packing Checklist (with localStorage persistence)
+      const STORAGE_KEY = 'jaipur_2026_mahim_nilanjana_adi_packing_v2';
       const checkboxes = document.querySelectorAll('.pack-checkbox');
       const progressBar = document.getElementById('packing-progress-bar');
       const progressText = document.getElementById('packing-progress-text');
@@ -1004,7 +1459,7 @@
           }
         });
 
-        const pct = Math.round((checkedCount / total) * 100);
+        const pct = total > 0 ? Math.round((checkedCount / total) * 100) : 0;
         progressBar.style.width = `${pct}%`;
         progressText.textContent = `${checkedCount} / ${total} Packed (${pct}%)`;
       };
@@ -1035,39 +1490,71 @@
 
       updatePackingProgress();
 
-      // 3. Out-of-Pocket Budget Estimator Logic
+      // 3. Itemized Interactive Budget Estimator
       let diningMode = 'balanced';
       let transportMode = 'mixed';
 
       const diningBtns = document.querySelectorAll('[data-dining]');
       const transportBtns = document.querySelectorAll('[data-transport]');
       const extraFortToggle = document.getElementById('extra-fort-toggle');
+      const patrikaToggle = document.getElementById('patrika-toggle');
       const shoppingSlider = document.getElementById('shopping-slider');
       const shoppingSliderVal = document.getElementById('shopping-slider-val');
       const shopPresetBtns = document.querySelectorAll('.shop-preset-btn');
 
+      const diningNoteEl = document.getElementById('dining-breakdown-note');
+      const transportNoteEl = document.getElementById('transport-breakdown-note');
+      const ticketBadgeEl = document.getElementById('ticket-badge');
+      const shoppingNoteEl = document.getElementById('shopping-suggestion-note');
+
       const estFoodEl = document.getElementById('est-food');
-      const estTicketsEl = document.getElementById('est-tickets');
       const estTravelEl = document.getElementById('est-travel');
+      const estTicketsEl = document.getElementById('est-tickets');
       const estShoppingEl = document.getElementById('est-shopping');
       const estTotalEl = document.getElementById('est-total');
+      const estPerDayEl = document.getElementById('est-per-day');
 
       const formatINR = (num) => '₹' + num.toLocaleString('en-IN');
+
+      const getShoppingSuggestion = (amt) => {
+        if (amt === 0) return 'Sightseeing & dining focus only (₹0 shopping allocation).';
+        if (amt <= 3000) return 'Covers: Sealed LMB Ghewar & Rawat Mawa Kachori boxes + Lac bangles.';
+        if (amt <= 7000) return 'Covers: 1 Double Jaipuri Razai (~₹4,000) + LMB Ghewar & Rawat Mawa Kachori boxes (~₹2,000).';
+        if (amt <= 15000) return 'Covers: Jaipuri Razai + Anokhi kurtas for family + Leather Mojari juttis + Blue Pottery & Mithai.';
+        return 'Covers: Kundan/Meenakari jewelry + Jaipuri Razai quilts + Anokhi apparel + Blue Pottery & Mithai hampers.';
+      };
 
       const recalculateBudget = () => {
         const foodCost = diningMode === 'balanced' ? 15400 : 22400;
         const travelCost = transportMode === 'mixed' ? 4200 : 7800;
-        // Base tickets (2 adults): Amber (400) + City Palace (600) + Hawa Mahal (200) + Jantar Mantar (200) + Albert Hall (100) = 1500
-        const ticketCost = extraFortToggle && extraFortToggle.checked ? 1800 : 1500;
-        const shoppingCost = shoppingSlider ? (parseInt(shoppingSlider.value, 10) || 0) : 5000;
-        const total = foodCost + travelCost + ticketCost + shoppingCost;
 
-        if (shoppingSliderVal) shoppingSliderVal.textContent = formatINR(shoppingCost);
-        if (estFoodEl) estFoodEl.textContent = formatINR(foodCost);
-        if (estTicketsEl) estTicketsEl.textContent = formatINR(ticketCost);
-        if (estTravelEl) estTravelEl.textContent = formatINR(travelCost);
-        if (estShoppingEl) estShoppingEl.textContent = formatINR(shoppingCost);
-        if (estTotalEl) estTotalEl.textContent = formatINR(total);
+        // Base tickets for 2 adults (Adi free): Amber (400) + City Palace (600) + Hawa Mahal (200) + Jantar Mantar (200) + Albert Hall (200) = 1600
+        let ticketCost = 1600;
+        if (extraFortToggle && extraFortToggle.checked) ticketCost += 300; // Jaigarh Fort ₹150 x 2
+        if (patrikaToggle && patrikaToggle.checked) ticketCost += 20;      // Patrika Gate ₹10 x 2
+
+        const shoppingCost = shoppingSlider ? (parseInt(shoppingSlider.value, 10) || 0) : 6000;
+        const total = foodCost + travelCost + ticketCost + shoppingCost;
+        const perDayAvg = Math.round(total / 4);
+
+        diningNoteEl.textContent = diningMode === 'balanced'
+          ? 'Includes 3 steamed rice breakfasts (~₹1,500) + 7 lunches & dinners incl. 1135 AD & Bar Palladio (~₹13,900).'
+          : 'Upper estimate across all 10 meals including full courses at 1135 AD, Bar Palladio & Peshawri/Cinnamon.';
+
+        transportNoteEl.textContent = transportMode === 'mixed'
+          ? 'Day 2 full-day AC cab for Amer/Jaigarh (₹2,500) + Uber/e-rickshaws on Days 1, 3, 4 (₹1,700).'
+          : 'Dedicated AC SUV & driver on standby across all 3 full touring days for effortless stroller & woolen storage.';
+
+        ticketBadgeEl.textContent = formatINR(ticketCost);
+        shoppingSliderVal.textContent = formatINR(shoppingCost);
+        shoppingNoteEl.textContent = getShoppingSuggestion(shoppingCost);
+
+        estFoodEl.textContent = formatINR(foodCost);
+        estTravelEl.textContent = formatINR(travelCost);
+        estTicketsEl.textContent = formatINR(ticketCost);
+        estShoppingEl.textContent = formatINR(shoppingCost);
+        estTotalEl.textContent = formatINR(total);
+        estPerDayEl.textContent = `~${formatINR(perDayAvg)} / day average (4 days)`;
       };
 
       diningBtns.forEach((btn) => {
@@ -1076,7 +1563,7 @@
           diningBtns.forEach((b) => {
             b.className = 'dining-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-white/10 text-pink-100 border border-white/15 hover:bg-white/20 transition';
           });
-          btn.className = 'dining-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-royal-terracotta text-white border border-pink-300 transition';
+          btn.className = 'dining-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-pinkcity-rose text-white border border-pink-300 transition';
           recalculateBudget();
         });
       });
@@ -1087,14 +1574,13 @@
           transportBtns.forEach((b) => {
             b.className = 'transport-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-white/10 text-pink-100 border border-white/15 hover:bg-white/20 transition';
           });
-          btn.className = 'transport-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-royal-terracotta text-white border border-pink-300 transition';
+          btn.className = 'transport-btn px-3 py-2.5 rounded-xl text-xs font-bold bg-pinkcity-rose text-white border border-pink-300 transition';
           recalculateBudget();
         });
       });
 
-      if (extraFortToggle) {
-        extraFortToggle.addEventListener('change', recalculateBudget);
-      }
+      if (extraFortToggle) extraFortToggle.addEventListener('change', recalculateBudget);
+      if (patrikaToggle) patrikaToggle.addEventListener('change', recalculateBudget);
 
       if (shoppingSlider) {
         shoppingSlider.addEventListener('input', recalculateBudget);
