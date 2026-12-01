@@ -1,0 +1,713 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaipur Day 3: Amber & Forts Loop</title>
+  <style>
+    /* ==========================================================================
+       Jaipur Sandstone & Royal Terracotta / Indigo Design Tokens
+       Completely self-contained CSS for instant offline/spotty-network loading
+       ========================================================================== */
+    :root {
+      --bg-sandstone: #FAF6F0;
+      --card-bg: #FFFFFF;
+      --royal-blue: #1E3A5F;
+      --royal-blue-dark: #142842;
+      --terracotta: #C85A32;
+      --terracotta-light: #FDF1EC;
+      --text-main: #1F2937;
+      --text-muted: #4B5563;
+      --border-soft: #E8DFD3;
+
+      --emerald-bg: #ECFDF5;
+      --emerald-text: #047857;
+      --emerald-border: #A7F3D0;
+
+      --amber-bg: #FFFBEB;
+      --amber-text: #B45309;
+      --amber-border: #FDE68A;
+
+      --rose-bg: #FFF1F2;
+      --rose-text: #BE123C;
+      --rose-border: #FECDD3;
+
+      --blue-bg: #EFF6FF;
+      --blue-text: #1D4ED8;
+      --blue-border: #BFDBFE;
+
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 4px 14px rgba(30, 58, 95, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-sandstone);
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    body {
+      padding-bottom: 48px;
+      overflow-x: hidden;
+    }
+
+    /* ==========================================================================
+       Header & Progress Bar
+       ========================================================================== */
+    .hero-header {
+      background: linear-gradient(135deg, var(--royal-blue) 0%, var(--royal-blue-dark) 100%);
+      color: #FFFFFF;
+      padding: 22px 18px 20px;
+      border-bottom: 4px solid var(--terracotta);
+    }
+
+    .hero-inner {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(200, 90, 50, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFD9C8;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .hero-subtitle {
+      font-size: 0.9rem;
+      color: #D8E3F0;
+      font-weight: 500;
+    }
+
+    /* Progress Tracker inside Header */
+    .progress-wrap {
+      margin-top: 16px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .progress-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 10px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #34D399, #10B981);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    /* ==========================================================================
+       Sticky Quick-Jump Navigation
+       ========================================================================== */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 246, 240, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 10px 12px;
+    }
+
+    .nav-scroll {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .nav-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-pill {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--royal-blue);
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-pill:hover,
+    .nav-pill:active {
+      background: var(--royal-blue);
+      color: #FFFFFF;
+      border-color: var(--royal-blue);
+    }
+
+    /* ==========================================================================
+       Main Container & Section Headings
+       ========================================================================== */
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 18px 14px 0;
+    }
+
+    .section-anchor {
+      scroll-margin-top: 68px;
+      margin-bottom: 28px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--royal-blue);
+      margin-bottom: 12px;
+    }
+
+    .section-heading .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       Cards & Badges
+       ========================================================================== */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 14px;
+      transition: opacity 0.25s ease, transform 0.2s ease;
+    }
+
+    .card.completed {
+      opacity: 0.62;
+      background: #F9FAFB;
+    }
+
+    .card.completed .stop-title {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    /* Cab Info Grid */
+    .cab-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .cab-item {
+      background: var(--bg-sandstone);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      border: 1px solid var(--border-soft);
+    }
+
+    .cab-item.full {
+      grid-column: 1 / -1;
+    }
+
+    .cab-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .cab-val {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--royal-blue);
+    }
+
+    .cab-val.highlight {
+      color: var(--terracotta);
+    }
+
+    /* Badges */
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0 12px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .badge-green {
+      background: var(--emerald-bg);
+      color: var(--emerald-text);
+      border-color: var(--emerald-border);
+    }
+
+    .badge-amber {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+      border-color: var(--amber-border);
+    }
+
+    .badge-rose {
+      background: var(--rose-bg);
+      color: var(--rose-text);
+      border-color: var(--rose-border);
+    }
+
+    .badge-blue {
+      background: var(--blue-bg);
+      color: var(--blue-text);
+      border-color: var(--blue-border);
+    }
+
+    /* ==========================================================================
+       Timeline Stop Cards
+       ========================================================================== */
+    .stop-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .time-pill {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      background: var(--terracotta-light);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .stop-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--royal-blue);
+      line-height: 1.3;
+    }
+
+    /* Mark Done Checkbox Button */
+    .done-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-sandstone);
+      border: 1px solid var(--border-soft);
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--royal-blue);
+      cursor: pointer;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .done-toggle input {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--emerald-text);
+      cursor: pointer;
+    }
+
+    .info-block {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .info-block p {
+      margin-bottom: 8px;
+    }
+
+    .info-label {
+      font-weight: 700;
+      color: var(--royal-blue);
+    }
+
+    .alert-box {
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 0.86rem;
+      margin-top: 10px;
+      border-left: 4px solid;
+    }
+
+    .alert-watch {
+      background: var(--amber-bg);
+      border-left-color: var(--amber-text);
+      color: #78350F;
+    }
+
+    .alert-critical {
+      background: var(--rose-bg);
+      border-left-color: var(--rose-text);
+      color: #881337;
+      font-weight: 600;
+    }
+
+    .alert-adi {
+      background: var(--blue-bg);
+      border-left-color: var(--royal-blue);
+      color: #1E3A8A;
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 12px;
+      width: 100%;
+      padding: 11px 14px;
+      background: var(--royal-blue);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+      transition: background 0.2s ease;
+    }
+
+    .map-btn:hover,
+    .map-btn:active {
+      background: var(--royal-blue-dark);
+    }
+
+    /* Lunch Options Sub-cards */
+    .lunch-option {
+      background: var(--bg-sandstone);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      margin-top: 10px;
+    }
+
+    .lunch-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--royal-blue);
+      margin-bottom: 3px;
+    }
+
+    .lunch-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      margin-bottom: 5px;
+    }
+
+    .lunch-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .mini-map-link {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--royal-blue);
+      text-decoration: underline;
+    }
+
+    /* ==========================================================================
+       Interactive Packing Checklist
+       ========================================================================== */
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--border-soft);
+      cursor: pointer;
+    }
+
+    .checklist-item:last-child {
+      border-bottom: none;
+    }
+
+    .checklist-item input {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--terracotta);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .checklist-text {
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    .checklist-item.checked .checklist-text {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       Driver Briefing Card & Copy Button
+       ========================================================================== */
+    .driver-note-box {
+      background: var(--bg-sandstone);
+      border: 1px dashed var(--terracotta);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      font-size: 0.88rem;
+      white-space: pre-line;
+      color: var(--text-main);
+      margin-bottom: 12px;
+    }
+
+    .copy-btn {
+      width: 100%;
+      padding: 13px 16px;
+      background: var(--terracotta);
+      color: #FFFFFF;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .copy-btn:active {
+      background: #A94724;
+    }
+
+    /* Toast Message */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--royal-blue-dark);
+      color: #FFFFFF;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Small Footer */
+    .footer-note {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       HEADER & LIVE PROGRESS TRACKER
+       ======================================================================== -->
+  <header class="hero-header">
+    <div class="hero-inner">
+      <span class="hero-kicker">Family Guide • 2 Adults + Adi</span>
+      <h1 class="hero-title">Jaipur Day 3: Amber &amp; Forts Loop</h1>
+      <p class="hero-subtitle">Wednesday, Dec 2, 2026 &bull; 10:00 AM – 5:15 PM &bull; ITC Rajputana</p>
+
+      <div class="progress-wrap">
+        <div class="progress-top">
+          <span>Day Progress</span>
+          <span id="progress-label">0/6 stops completed</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="progress-fill" class="progress-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       STICKY QUICK-JUMP NAVIGATION
+       ======================================================================== -->
+  <nav class="sticky-nav" aria-label="Quick navigation">
+    <div class="nav-scroll">
+      <a class="nav-pill" href="#cab-info">Cab Info</a>
+      <a class="nav-pill" href="#route-stops">Route &amp; Stops</a>
+      <a class="nav-pill" href="#lunch-stop">Lunch</a>
+      <a class="nav-pill" href="#checklist">Checklist</a>
+      <a class="nav-pill" href="#driver-note">Driver Note</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ======================================================================
+         1. SAVAARI CAB BOOKING CARD
+         ====================================================================== -->
+    <section id="cab-info" class="section-anchor">
+      <h2 class="section-heading"><span class="dot"></span>Savaari Cab Details</h2>
+      <div class="card">
+        <div class="badge-row" style="margin-top: 0;">
+          <span class="badge badge-green">&#10003; Confirmed Local Package</span>
+          <span class="badge badge-blue">Route: ~38 km total</span>
+        </div>
+        <div class="cab-grid">
+          <div class="cab-item">
+            <div class="cab-label">Booking ID</div>
+            <div class="cab-val">13661187</div>
+          </div>
+          <div class="cab-item">
+            <div class="cab-label">Driver</div>
+            <div class="cab-val">Mangal Ram</div>
+          </div>
+          <div class="cab-item">
+            <div class="cab-label">Vehicle</div>
+            <div class="cab-val">Ertiga (RJ-14-TG-1420)</div>
+          </div>
+          <div class="cab-item">
+            <div class="cab-label">Package Window</div>
+            <div class="cab-val">8 hr / 80 km (10 AM–6 PM)</div>
+          </div>
+          <div class="cab-item full">
+            <div class="cab-label">Fare Balance Due</div>
+            <div class="cab-val highlight">₹2,811 (Advance Paid: ₹0) + Monument parking at actuals</div>
+          </div>
+          <div class="cab-item full">
+            <div class="cab-label">Pickup &amp; Drop</div>
+            <div class="cab-val">ITC Rajputana, Palace Road, Gopalbari</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. INTERACTIVE STOP-BY-STOP SEQUENCE
+         ====================================================================== -->
+    <section id="route-stops" class="section-anchor">
+      <h2 class="section-heading"><span class="dot"></span>Route &amp; Stop Sequence</h2>
+
+      <!-- STOP 1: Departure -->
+      <article class="card">
+        <div class="stop-header">
+          <div>
+            <span class="time-pill">10:00 AM – 10:35 AM</span>
+            <h3 class="stop-title">1. Depart ITC Rajputana &rarr; Amber Palace</h3>
+          </div>
+        </div>
+        <div class="info-block">
+          <p><span class="info-label">Morning Prep:</span> Grab a light steamed breakfast (idli/poha) at the hotel buffet before 9:45 AM. Fold the 3rd row of the Ertiga to slide the 12 kg stroller in cleanly.</p>
+        </div>
+      </article>
+
+      <!-- STOP 2: Amber Palace (Trackable 1/6) -->
+      <article class="card" data-stop-card="stop-amber">
+        <div class="stop-header">
+          <div>
+            <span class="time-pill">10:35 AM – 12:15 PM</span>
+            <h3 class="stop-title">2. Amber Palace (Amer Fort)</h3>
+          </div>
+          <label class="done-toggle">
+            <input type="checkbox" class="stop-checkbox" data-stop-id="stop-amber" />
+            Done
+          </label>
+        </div>
+
+        <div class="badge-row">
+          <span class="badge badge-rose">&#128683; LEAVE STROLLER IN ERTIGA</span>
+          <span class="badge badge-blue">₹200 / Indian Adult &bull; Kids &lt;7 Free</span>
+        </div>
+
+        <div class="info-block">
+          <p><span class="info-label">Significance:</span> 16th-century UNESCO World Heritage hill palace built by Raja Man Singh I and expanded by Mirza Raja Jai Singh I—famed for its Rajput-Mughal fusion, Diwan-i-Aam, Ganesh Pol, and the dazzling Sheesh Mahal (Mirror Palace).</p>
+          <p><span class="info-label">Logistics Tip:</span> Ask Mangal Ram to drop you at the upper <strong>Suraj Pol (back gate)</strong> OR take the official battery cart/jeep from the base to Jaleb Chowk to avoid the steep cobbled climb.</p>
+        </div>
+
+        <div class="alert-box alert-watch">
+          <strong>What to Watch Out For:</strong> Skip elephant rides (long queues &amp; slow); ignore unofficial guides/hawkers at the gate; steep narrow stone steps past Ganesh Pol (skip the upper Zenana maze if Adi gets tired); watch out for monkeys near outer walls.
+        </div>
+
+        <div class="alert-box alert-adi">
+          <strong>Adi Tip:</strong> Focus on Jaleb Chowk, Diwan-i-Aam, and Sheesh Mahal (~90 mins total) so he doesn't burn out.
+        </div>
+
+        <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Amber+Palace+Jaipur" target="_blank" rel="noopener">
+          &#128205; Open Amber Palace in Google Maps
+        </a>
+      </article>
+
+      <!-- STOP 3: Panna Meena ka Kund (Trackable 2/6) -->
+      <article class="card" data-stop-card="stop-kund">
+        <div class="stop-header">
+          <div>
+            <span clas
